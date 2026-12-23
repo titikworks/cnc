@@ -13,9 +13,13 @@
   function lh(s) { var h = 5381; s = String(s); for (var i = 0; i < s.length; i++) h = ((h << 5) + h + s.charCodeAt(i)) | 0; return String(h); }
   function pins(v) { try { if (v === undefined) return JSON.parse(localStorage.getItem("cq_local_pins") || "{}"); localStorage.setItem("cq_local_pins", JSON.stringify(v)); } catch (e) { return {}; } }
 
+  // aksi yang membawa token login (dan kunci host kalau layar #host dibuka dengan kunci)
+  var AUTH = ["getMyQuizResults", "submitQuizResult", "getQuizzes", "getAllQuizResults", "listStaff", "approveStaff", "rejectStaff", "upsertStaff", "removeStaff", "resetPin", "saveQuiz", "importQuizzes", "deleteQuiz"];
+  var api = { key: "" };
+
   async function get(action, params) {
     params = Object.assign({}, params || {});
-    if (action === "getMyQuizResults") params.token = tok();
+    if (AUTH.indexOf(action) >= 0) { params.token = tok(); if (api.key) params.key = api.key; }
     if (LOCAL) return localGet(action, params);
     try {
       var res = await fetch(C.API_URL + "?" + new URLSearchParams(Object.assign({ action: action }, params || {})).toString());
@@ -23,7 +27,7 @@
     } catch (e) { return { error: "connection" }; }
   }
   async function post(action, payload) {
-    if (action === "submitQuizResult") payload = Object.assign({}, payload, { token: tok() });
+    if (AUTH.indexOf(action) >= 0) { payload = Object.assign({}, payload, { token: tok() }); if (api.key) payload.key = payload.key || api.key; }
     if (LOCAL) return localPost(action, payload);
     try {
       // tanpa header Content-Type supaya tidak kena CORS preflight (Apps Script tidak bisa menjawabnya)
@@ -56,9 +60,11 @@
       if (Q[k2] !== lh(payload.pin)) return Promise.resolve({ error: "wrong_pin", left: 4 });
       return Promise.resolve({ ok: true, token: "local" });
     }
+    if (action === "register") return Promise.resolve({ error: "local_mode" });
     if (action === "resetPin") { var R = pins(); delete R[norm(payload.name)]; pins(R); return Promise.resolve({ ok: true }); }
     return Promise.resolve({ error: "unknown_action" });
   }
 
-  window.QuizAPI = { get: get, post: post, local: LOCAL, norm: norm };
+  api.get = get; api.post = post; api.local = LOCAL; api.norm = norm;
+  window.QuizAPI = api;
 })();

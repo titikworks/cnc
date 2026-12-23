@@ -125,3 +125,36 @@ button.secondary:hover{border-color:var(--gold)}
 .who-role{font-family:var(--head);font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-top:6px}
 .who-name{font-family:var(--head);font-size:24px;font-weight:700;line-height:1.25;margin-top:6px}
 input.pin{text-align:center;font-family:var(--head);font-size:32px;font-weight:700;letter-spacing:.6em;padding:12px 10px 12px 22px}
+
+/* v2: form, panel admin, quiz manager */
+select.fs,textarea.fs{display:block;width:100%;padding:13px 15px;font:inherit;font-size:16px;color:var(--ivory);background:var(--ground);border:1.5px solid var(--line);border-radius:12px;margin-bottom:14px}
+textarea.fs{resize:vertical;line-height:1.45}
+select.fs:focus,textarea.fs:focus{outline:none;border-color:var(--gold)}
+select.fs:disabled{opacity:.5}
+.admin-card{border-color:var(--gold)}
+.tabs{display:flex;gap:6px;margin-bottom:14px;overflow-x:auto;padding-bottom:2px}
+.tabs button{flex:1;white-space:nowrap;padding:10px 6px;border-radius:99px;border:1.5px solid var(--line);background:transparent;color:var(--ivory-mute);font-size:10px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;cursor:pointer}
+.tabs button.on{background:var(--gold);border-color:var(--gold);color:var(--black)}
+.ap{border:1.5px solid var(--line);border-radius:14px;padding:14px;margin-bottom:10px}
+.ap .t{font-weight:700;font-size:14px;letter-spacing:.06em}.ap .s{font-size:12px;color:var(--ivory-mute);margin-top:3px}
+.row2{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.tag{display:inline-block;font-size:10px;letter-spacing:.12em;text-transform:uppercase;border:1px solid var(--gold);color:var(--gold);border-radius:99px;padding:2px 8px;margin-left:6px;vertical-align:middle}
+.btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+button.mini{padding:9px 14px;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;border:1.5px solid var(--line);background:transparent;color:var(--gold);border-radius:99px;cursor:pointer}
+button.mini:hover:not(:disabled){border-color:var(--gold)}button.mini:disabled{opacity:.3}
+button.mini.ok{background:var(--gold);border-color:var(--gold);color:var(--black)}
+button.mini.bad{color:var(--bad);border-color:rgba(224,122,90,.45)}
+label.inl{margin:10px 0 0;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+label.inl select{margin-top:6px;margin-bottom:0}
+.qrow{display:flex;gap:10px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--line)}
+.qrow:last-child{border:none}
+.qn{flex:none;width:30px;font-family:var(--head);font-weight:700;color:var(--gold);font-size:18px}
+.qt{flex:1;min-width:0;font-size:14px;line-height:1.4}.qt .s{font-size:12px;color:var(--ivory-mute);margin-top:3px}
+.qb{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end;max-width:150px}
+.qb button.mini{padding:7px 10px}
+.orow{display:flex;align-items:center;gap:8px;margin-bottom:10px}
+.orow input[type=radio]{accent-color:var(--gold);width:20px;height:20px;flex:none}
+.orow .ol{font-family:var(--head);font-weight:700;color:var(--gold);width:16px}
+.orow input.on{margin:0;flex:1}
+.errs{margin:0;padding-left:18px;font-size:13px;color:var(--bad);line-height:1.6}
+input[type=text]{margin-bottom:14px}

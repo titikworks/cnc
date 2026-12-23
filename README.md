@@ -63,9 +63,22 @@ GitHub Pages: upload ke repo, Settings > Pages > main / root. Atau Vercel/Netlif
   tapi pindahkan penilaian ke server kalau nilai dipakai untuk keputusan.
 
 
-## PIN staff
-- Pertama kali masuk: ketik nama, pilih, lalu buat PIN 4 angka sendiri (diketik dua kali).
-- Berikutnya: ketik nama, pilih, masukkan PIN. Salah 5 kali = terkunci 5 menit.
-- PIN disimpan sebagai hash di tab "Pins" pada Google Sheet. Jangan bagikan tab itu.
-- Lupa PIN: buka `#host`, kartu "Reset PIN staff", pilih nama, klik Reset. Orangnya membuat PIN baru saat masuk.
-- Setelah mengubah `backend/Code.gs`: Deploy, Manage deployments, Edit, New version.
+## Versi 2: PIN, daftar mandiri, panel admin, Quiz Manager
+
+**Staff**
+- Nama ada di daftar: ketik nama, pilih, lalu buat PIN 4 angka (pertama kali) atau masukkan PIN. Salah 5 kali = terkunci 5 menit.
+- Nama belum ada: tombol "Namaku tidak ada di daftar", isi nama, department, posisi dan PIN. Status "Menunggu persetujuan" sampai admin menyetujui.
+
+**Admin (Rohendi Frinsen)**
+- Login seperti staff (nama + PIN). Pertama kali, isi juga kolom Kunci admin (isi HOST_KEY di Code.gs). Setelah itu cukup PIN.
+- Di beranda muncul kartu "Menu admin" yang membuka panel: Leaderboard, Persetujuan, Staff (tambah, edit, reset PIN, hapus) dan Quiz (Quiz Manager).
+- Admin tambahan: ubah kolom IsAdmin di tab Staff menjadi TRUE.
+- `#host` tetap bisa dipakai dengan kunci host (cadangan).
+
+**Quiz Manager**
+- Soal disimpan di Sheet (tab Quizzes dan Questions). Pertama kali: tekan "Kirim soal bawaan ke server".
+- Tambah, edit, hapus, urutkan soal. Status Draft menyembunyikan quiz dari staff. Tombol Tes memainkan quiz tanpa menyimpan nilai.
+- Export CSV atau JSON per quiz atau semua. Import CSV atau JSON: quiz dengan id yang sama ditimpa, id baru ditambah. Pakai "Template CSV" sebagai contoh isi (kolom correct diisi A sampai D).
+
+**Pasang ulang backend** setiap `backend/Code.gs` berubah: paste di Apps Script, isi HOST_KEY, lalu Deploy, Manage deployments, Edit, New version.
+Tab "Pins" dan "Staff" jangan dibagikan. `js/config.js` (berisi API_URL) jangan ditimpa saat upload.

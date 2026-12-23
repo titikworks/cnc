@@ -1,0 +1,66 @@
+{
+ "departments": [
+  {
+   "id": "Bar",
+   "team": "bar",
+   "positions": [
+    "Head Bar",
+    "Bartender",
+    "Barback (Jr. Bartender)"
+   ]
+  },
+  {
+   "id": "Floor",
+   "team": "floor",
+   "positions": [
+    "Floor Supervisor",
+    "Server",
+    "Runner",
+    "Cashier",
+    "Housekeeper"
+   ]
+  },
+  {
+   "id": "VIP",
+   "team": "vip",
+   "positions": [
+    "VIP Hosts"
+   ]
+  },
+  {
+   "id": "Security",
+   "team": "",
+   "positions": [
+    "Chief Security",
+    "Security"
+   ]
+  },
+  {
+   "id": "Entertainment",
+   "team": "",
+   "positions": [
+    "Resident DJ",
+    "Lighting Jockey",
+    "Photographer / Videographer",
+    "Party Girl"
+   ]
+  },
+  {
+   "id": "Management",
+   "team": "",
+   "positions": [
+    "Operations Manager",
+    "General Manager",
+    "Admin / Finance",
+    "HR"
+   ]
+  },
+  {
+   "id": "Lainnya",
+   "team": "",
+   "positions": [
+    "Lainnya"
+   ]
+  }
+ ]
+}
