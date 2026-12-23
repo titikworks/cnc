@@ -246,16 +246,17 @@
     setTimeout(function () { countdown(n - 1); }, 800);
   }
   function showQ() {
-    var P = S.play, q = P.quiz.questions[P.order[P.i]], T = C.SECONDS_PER_QUESTION;
+    var P = S.play, q = P.quiz.questions[P.order[P.i]], T = C.SECONDS_PER_QUESTION, TIMED = C.TIMED === true;
     var opts = shuffle(q.options.map(function (t, k) { return { t: t, c: k === q.answer }; }));
     P.cur = { q: q, opts: opts, done: false, t: Date.now() };
     var h = '<div class="top"><span>' + (P.i + 1) + ' / ' + P.order.length + '</span><span>' + (P.streak > 1 ? "\uD83D\uDD25 " + P.streak + " streak \u00B7 " : "") + '<b>' + P.pts + '</b> poin</span></div>' +
-      '<div class="pbar"><i style="width:' + (P.i / P.order.length * 100) + '%"></i></div><div class="tbar"><i id="tb"></i></div>' +
-      '<div class="top"><span class="sec">' + esc(q.section) + '</span><span id="tl">' + T + '</span></div><div class="q">' + esc(q.q) + '</div><div class="opts">';
+      '<div class="pbar"><i style="width:' + (P.i / P.order.length * 100) + '%"></i></div>' + (TIMED ? '<div class="tbar"><i id="tb"></i></div>' : "") +
+      '<div class="top"><span class="sec">' + esc(q.section) + '</span>' + (TIMED ? '<span id="tl">' + T + '</span>' : "") + '</div><div class="q">' + esc(q.q) + '</div><div class="opts">';
     opts.forEach(function (o, k) { h += '<button class="opt c' + k + '" data-k="' + k + '"><span class="k">' + SH[k] + '</span><span>' + esc(o.t) + '</span></button>'; });
     app.innerHTML = h + '</div><div id="fb"></div>'; window.scrollTo(0, 0);
     Array.prototype.forEach.call(app.querySelectorAll(".opt"), function (b) { b.addEventListener("click", function () { pick(+b.getAttribute("data-k")); }); });
     clearInterval(tmr);
+    if (!TIMED) return; // tanpa batas waktu: jawab sepelan yang dibutuhkan
     tmr = setInterval(function () {
       var left = Math.max(0, T - (Date.now() - P.cur.t) / 1000), tb = document.getElementById("tb"), tl = document.getElementById("tl");
       if (!tb) return clearInterval(tmr);
@@ -265,8 +266,8 @@
   }
   function pick(k) {
     var P = S.play, c = P && P.cur; if (!c || c.done) return; c.done = true; clearInterval(tmr);
-    var T = C.SECONDS_PER_QUESTION, el = Math.min(T, (Date.now() - c.t) / 1000), ok = k >= 0 && c.opts[k].c, gain = 0;
-    if (ok) { gain = Math.round(1000 * (1 - (el / T) / 2)); P.streak++; if (P.streak >= 3) gain += 100; P.pts += gain; P.right++; }
+    var T = C.SECONDS_PER_QUESTION, TIMED = C.TIMED === true, el = Math.min(T, (Date.now() - c.t) / 1000), ok = k >= 0 && c.opts[k].c, gain = 0;
+    if (ok) { gain = TIMED ? Math.round(1000 * (1 - (el / T) / 2)) : 1000; P.streak++; if (P.streak >= 3) gain += 100; P.pts += gain; P.right++; }
     else { P.streak = 0; P.wrong.push({ q: c.q, mine: k < 0 ? "(tidak menjawab, waktu habis)" : c.opts[k].t }); }
     Array.prototype.forEach.call(app.querySelectorAll(".opt"), function (b, j) {
       b.disabled = true;
