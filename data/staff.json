@@ -1,1 +1,108 @@
-{"staff":[]}
+{
+ "staff": [
+  {
+   "name": "I Gusti Bagus Kresna Putra",
+   "role": "Head Bar"
+  },
+  {
+   "name": "Putu Krisna Arya Wiguna",
+   "role": "Floor Supervisor"
+  },
+  {
+   "name": "Subenshen",
+   "role": "Floor Supervisor"
+  },
+  {
+   "name": "Gayatri Sukma Diningrum",
+   "role": "VIP Hosts"
+  },
+  {
+   "name": "Made Ani Oktaviani",
+   "role": "VIP Hosts"
+  },
+  {
+   "name": "Louis Yudha Pratama Siboro",
+   "role": "Server"
+  },
+  {
+   "name": "Made Suardi Kertiyasa",
+   "role": "Server"
+  },
+  {
+   "name": "Siti Armelyza Putri",
+   "role": "Server"
+  },
+  {
+   "name": "I Putu Putra Yasa",
+   "role": "Server"
+  },
+  {
+   "name": "Komang Okta Satwika",
+   "role": "Server"
+  },
+  {
+   "name": "Dimas Putra Handoyo",
+   "role": "Runner"
+  },
+  {
+   "name": "Dwi Fatmawati",
+   "role": "Cashier"
+  },
+  {
+   "name": "I Gusti Ayu Putu Okta Ratna Sari",
+   "role": "Cashier"
+  },
+  {
+   "name": "Ni Komang Wahyuni Maheswari",
+   "role": "Cashier"
+  },
+  {
+   "name": "Gede Rangga Rismawa",
+   "role": "Bartender"
+  },
+  {
+   "name": "Kadek Oyik Eka Putra",
+   "role": "Bartender"
+  },
+  {
+   "name": "Kadek Priya Kertiyasa",
+   "role": "Bartender"
+  },
+  {
+   "name": "Kadek Yoga Ariwiguna",
+   "role": "Bartender"
+  },
+  {
+   "name": "Yoseph Denny Suhendar",
+   "role": "Bartender"
+  },
+  {
+   "name": "I Gusti Agung Dwi Praba Amiarsa",
+   "role": "Barback (Jr. Bartender)"
+  },
+  {
+   "name": "I Kadek Wira Negara",
+   "role": "Barback (Jr. Bartender)"
+  },
+  {
+   "name": "Ni Putu Selin",
+   "role": "Barback (Jr. Bartender)"
+  },
+  {
+   "name": "Reyhan Agata Izzan Shafa",
+   "role": "Barback (Jr. Bartender)"
+  },
+  {
+   "name": "Ervi Ardani",
+   "role": "Housekeeper"
+  },
+  {
+   "name": "Ni Wayan Dianayanti",
+   "role": "Housekeeper"
+  },
+  {
+   "name": "Elfira Cahyani",
+   "role": "Housekeeper"
+  }
+ ]
+}
