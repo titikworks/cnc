@@ -237,7 +237,7 @@
   /* ---------------- play ---------------- */
   function startQuiz(id, quizObj, opts) {
     var q = quizObj || S.quizzes.filter(function (x) { return x.id === id; })[0]; if (!q || !q.questions.length) return;
-    S.play = { quiz: q, i: 0, pts: 0, right: 0, streak: 0, wrong: [], t0: Date.now(), order: q.questions.map(function (_, i) { return i; }), test: !!(opts && opts.test), onExit: opts && opts.onExit };
+    S.play = { quiz: q, i: 0, pts: 0, right: 0, streak: 0, wrong: [], t0: Date.now(), order: q.questions.map(function (_, i) { return i; }), test: !!(opts && opts.test), onExit: opts && opts.onExit, hist: [] };
     countdown(3);
   }
   function countdown(n) {
@@ -249,12 +249,13 @@
     var P = S.play, q = P.quiz.questions[P.order[P.i]], T = C.SECONDS_PER_QUESTION, TIMED = C.TIMED === true;
     var opts = shuffle(q.options.map(function (t, k) { return { t: t, c: k === q.answer }; }));
     P.cur = { q: q, opts: opts, done: false, t: Date.now() };
-    var h = '<div class="top"><span>' + (P.i + 1) + ' / ' + P.order.length + '</span><span>' + (P.streak > 1 ? "\uD83D\uDD25 " + P.streak + " streak \u00B7 " : "") + '<b>' + P.pts + '</b> poin</span></div>' +
+    var h = '<div class="top"><span>' + (P.i > 0 ? '<button class="mini bk" id="bk">\u2190 Sebelumnya</button> ' : "") + (P.i + 1) + ' / ' + P.order.length + '</span><span>' + (P.streak > 1 ? "\uD83D\uDD25 " + P.streak + " streak \u00B7 " : "") + '<b>' + P.pts + '</b> poin</span></div>' +
       '<div class="pbar"><i style="width:' + (P.i / P.order.length * 100) + '%"></i></div>' + (TIMED ? '<div class="tbar"><i id="tb"></i></div>' : "") +
       '<div class="top"><span class="sec">' + esc(q.section) + '</span>' + (TIMED ? '<span id="tl">' + T + '</span>' : "") + '</div><div class="q">' + esc(q.q) + '</div><div class="opts">';
     opts.forEach(function (o, k) { h += '<button class="opt c' + k + '" data-k="' + k + '"><span class="k">' + SH[k] + '</span><span>' + esc(o.t) + '</span></button>'; });
     app.innerHTML = h + '</div><div id="fb"></div>'; window.scrollTo(0, 0);
     Array.prototype.forEach.call(app.querySelectorAll(".opt"), function (b) { b.addEventListener("click", function () { pick(+b.getAttribute("data-k")); }); });
+    var bk = document.getElementById("bk"); if (bk) bk.addEventListener("click", function () { reviewPrev(P.i - 1); });
     clearInterval(tmr);
     if (!TIMED) return; // tanpa batas waktu: jawab sepelan yang dibutuhkan
     tmr = setInterval(function () {
@@ -273,13 +274,40 @@
       b.disabled = true;
       if (c.opts[j].c) b.classList.add("right"); else { b.classList.add("dim"); if (j === k) b.classList.add("pickbad"); }
     });
+    P.hist[P.i] = { q: c.q, opts: c.opts, k: k, ok: ok };
     var last = P.i === P.order.length - 1;
-    document.getElementById("fb").innerHTML = '<div class="res"><div class="big ' + (ok ? "ok" : "bad") + '">' + (k < 0 ? "Waktu habis!" : ok ? "Benar!" : "Belum tepat") + '</div><div class="pts">' + (ok ? "+" + gain + " poin" + (P.streak >= 3 ? " (bonus streak)" : "") : "+0 poin") + '</div><div class="why">' + esc(c.q.why) + '</div></div><button class="primary" id="nx" style="margin-top:12px">' + (last ? "Lihat hasil" : "Soal berikutnya") + '</button>';
+    document.getElementById("fb").innerHTML = '<div class="res"><div class="big ' + (ok ? "ok" : "bad") + '">' + (k < 0 ? "Waktu habis!" : ok ? "Benar!" : "Belum tepat") + '</div><div class="pts">' + (ok ? "+" + gain + " poin" + (P.streak >= 3 ? " (bonus streak)" : "") : "+0 poin") + '</div><div class="why">' + esc(c.q.why) + '</div></div><button class="primary" id="nx" style="margin-top:12px">' + (last ? "Lihat hasil" : "Soal berikutnya") + '</button>' + (P.i > 0 ? '<button class="secondary" id="pv">\u2190 Soal sebelumnya</button>' : "");
+    var pv = document.getElementById("pv"); if (pv) pv.addEventListener("click", function () { reviewPrev(P.i - 1); });
     var nx = document.getElementById("nx"); nx.addEventListener("click", function () { P.i++; if (P.i >= P.order.length) finish(); else showQ(); }); nx.focus();
+  }
+
+  /* ---------------- lihat soal sebelumnya (hanya baca) ---------------- */
+  function reviewPrev(idx) {
+    var P = S.play, H = P && P.hist[idx]; if (!H) return;
+    var ov = document.getElementById("rv");
+    if (!ov) { ov = document.createElement("div"); ov.id = "rv"; ov.className = "rv"; document.body.appendChild(ov); }
+    var maxI = P.i - 1;
+    var h = '<div class="rvin"><div class="top"><span>Soal ' + (idx + 1) + ' dari ' + P.order.length + ' (hanya lihat)</span><button class="mini" id="rvx">Tutup</button></div>' +
+      '<div class="sec">' + esc(H.q.section) + '</div><div class="q" style="min-height:0">' + esc(H.q.q) + '</div>';
+    H.opts.forEach(function (o, j) {
+      var cls = o.c ? " right" : (j === H.k ? " wrongpick" : "");
+      h += '<div class="rvopt' + cls + '"><span class="k">' + SH[j] + '</span><span>' + esc(o.t) + '</span>' + (j === H.k ? '<em>jawabanmu</em>' : "") + '</div>';
+    });
+    if (H.k < 0) h += '<div class="muted">Kamu tidak menjawab soal ini.</div>';
+    h += '<div class="res"><div class="big ' + (H.ok ? "ok" : "bad") + '">' + (H.ok ? "Benar" : "Belum tepat") + '</div><div class="why">' + esc(H.q.why) + '</div></div>' +
+      '<div class="btns"><button class="mini" id="rvp"' + (idx <= 0 ? " disabled" : "") + '>\u2190 Sebelumnya</button><button class="mini" id="rvn"' + (idx >= maxI ? " disabled" : "") + '>Berikutnya \u2192</button></div>' +
+      '<button class="primary" id="rvb" style="margin-top:14px">Kembali ke soal ' + (P.i + 1) + '</button></div>';
+    ov.innerHTML = h; ov.scrollTop = 0;
+    function close() { ov.remove(); }
+    document.getElementById("rvx").addEventListener("click", close);
+    document.getElementById("rvb").addEventListener("click", close);
+    document.getElementById("rvp").addEventListener("click", function () { reviewPrev(idx - 1); });
+    document.getElementById("rvn").addEventListener("click", function () { reviewPrev(idx + 1); });
   }
 
   /* ---------------- hasil ---------------- */
   async function finish() {
+    var ov0 = document.getElementById("rv"); if (ov0) ov0.remove();
     var P = S.play, n = P.order.length, score = Math.round(P.right / n * 100), pass = score >= C.PASS_MARK;
     var payload = { name: uname(), clientId: uid(), quizId: P.quiz.id, quizTitle: P.quiz.title, score: score, correct: P.right, total: n, points: P.pts, seconds: Math.round((Date.now() - P.t0) / 1000) };
     var h = topbar(P.test ? "Mode tes (tidak disimpan)" : uname()) + '<div class="card center"><div class="muted">Nilai kamu</div><div class="score">' + score + '</div><span class="pill ' + (pass ? "pass" : "fail") + '">' + (pass ? "LULUS" : "BELUM LULUS (min " + C.PASS_MARK + ")") + '</span>' +

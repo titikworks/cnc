@@ -158,3 +158,13 @@ label.inl select{margin-top:6px;margin-bottom:0}
 .orow input.on{margin:0;flex:1}
 .errs{margin:0;padding-left:18px;font-size:13px;color:var(--bad);line-height:1.6}
 input[type=text]{margin-bottom:14px}
+
+/* lihat soal sebelumnya */
+.rv{position:fixed;inset:0;z-index:30;background:var(--ground);overflow-y:auto}
+.rvin{max-width:720px;margin:0 auto;padding:16px;padding-bottom:60px}
+.rvopt{display:flex;gap:10px;align-items:center;padding:14px;border:1.5px solid var(--line);border-radius:14px;margin-bottom:10px;font-size:15px}
+.rvopt .k{flex:none;width:26px;text-align:center;font-size:18px;color:var(--ivory-mute)}
+.rvopt em{margin-left:auto;font-style:normal;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--ivory-mute)}
+.rvopt.right{border-color:var(--ok);background:rgba(143,191,154,.12)}
+.rvopt.wrongpick{border-color:var(--bad);background:rgba(224,122,90,.12)}
+button.mini.bk{margin-right:6px;padding:6px 11px}
