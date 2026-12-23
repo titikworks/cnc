@@ -39,8 +39,14 @@ window.QuizHost = function (app, S, esc, topbar) {
   function shell() {
     var qs = '<option value="all"' + (F.quiz === "all" ? " selected" : "") + '>Semua quiz (rata-rata)</option>' + S.quizzes.map(function (q) { return opt(q.id, q.title, F.quiz); }).join("");
     app.innerHTML = topbar("Layar host", '<button id="x">Keluar</button>') +
-      '<div class="filters"><label>Quiz<select id="fq">' + qs + '</select></label><label>Tim<select id="ft">' + TEAMS.map(function (t) { return opt(t[0], t[1], F.team); }).join("") + '</select></label></div><div id="hb"></div>';
+      '<div class="filters"><label>Quiz<select id="fq">' + qs + '</select></label><label>Tim<select id="ft">' + TEAMS.map(function (t) { return opt(t[0], t[1], F.team); }).join("") + '</select></label></div><div id="hb"></div><div class="card" id="rp"><h2>Reset PIN staff</h2><div class="muted" style="margin-bottom:10px">Dipakai kalau ada yang lupa PIN. Setelah reset, orangnya membuat PIN baru saat masuk.</div><div class="filters"><label>Nama<select id="rn">' + (S.staff || []).map(function (x) { return opt(x.name, x.name + " (" + x.role + ")", ""); }).join("") + '</select></label></div><button class="secondary" id="rb">Reset PIN</button><div class="muted center" id="rm" style="margin-top:8px"></div></div>';
     document.getElementById("x").addEventListener("click", function () { ls(KEYNAME, ""); stop(); location.hash = ""; });
+    document.getElementById("rb").addEventListener("click", async function () {
+      var n = document.getElementById("rn").value, m = document.getElementById("rm");
+      if (!n || !confirm("Reset PIN untuk " + n + "?")) return;
+      var res = await QuizAPI.post("resetPin", { name: n, key: ls(KEYNAME) || "" });
+      m.textContent = res.ok ? (res.existed === false ? n + " belum punya PIN." : "PIN " + n + " sudah di-reset.") : "Gagal reset (" + (res.error || "?") + ").";
+    });
     document.getElementById("fq").addEventListener("change", function (e) { F.quiz = e.target.value; draw(); });
     document.getElementById("ft").addEventListener("change", function (e) { F.team = e.target.value; draw(); });
   }

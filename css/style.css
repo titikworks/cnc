@@ -120,3 +120,8 @@ button.secondary:hover{border-color:var(--gold)}
 .filters label{flex:1;min-width:150px;margin:0;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
 .filters select{display:block;width:100%;margin-top:6px;padding:11px 12px;font:inherit;font-size:15px;letter-spacing:0;text-transform:none;color:var(--ivory);background:var(--panel);border:1.5px solid var(--line);border-radius:12px}
 .filters select:focus{outline:none;border-color:var(--gold)}
+
+/* PIN dan identitas */
+.who-role{font-family:var(--head);font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-top:6px}
+.who-name{font-family:var(--head);font-size:24px;font-weight:700;line-height:1.25;margin-top:6px}
+input.pin{text-align:center;font-family:var(--head);font-size:32px;font-weight:700;letter-spacing:.6em;padding:12px 10px 12px 22px}

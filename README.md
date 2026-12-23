@@ -61,3 +61,11 @@ GitHub Pages: upload ke repo, Settings > Pages > main / root. Atau Vercel/Netlif
   kalau nilai mulai dipakai untuk keputusan, tambahkan PIN per orang.
 - Kunci jawaban ada di `data/quizzes.json`, jadi bisa diintip lewat browser. Sama alasannya: aman untuk latihan,
   tapi pindahkan penilaian ke server kalau nilai dipakai untuk keputusan.
+
+
+## PIN staff
+- Pertama kali masuk: ketik nama, pilih, lalu buat PIN 4 angka sendiri (diketik dua kali).
+- Berikutnya: ketik nama, pilih, masukkan PIN. Salah 5 kali = terkunci 5 menit.
+- PIN disimpan sebagai hash di tab "Pins" pada Google Sheet. Jangan bagikan tab itu.
+- Lupa PIN: buka `#host`, kartu "Reset PIN staff", pilih nama, klik Reset. Orangnya membuat PIN baru saat masuk.
+- Setelah mengubah `backend/Code.gs`: Deploy, Manage deployments, Edit, New version.
