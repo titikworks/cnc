@@ -71,7 +71,8 @@
     if (pend) h += '<div class="pending">' + pend + ' hasil belum tersimpan ke server. <a href="#" id="retry">Simpan sekarang</a></div>';
     h += '<div class="stats"><div class="stat"><b>' + (last === null ? "-" : last) + '</b><span>Terakhir</span></div><div class="stat"><b>' + (avg === null ? "-" : avg) + '</b><span>Rata-rata</span></div><div class="stat"><b>' + (best === null ? "-" : best) + '</b><span>Terbaik</span></div><div class="stat"><b>' + (mavg === null ? "-" : mavg) + '</b><span>Bulan ini</span></div></div>';
     h += '<div class="card"><h2>Quiz tersedia</h2>';
-    S.quizzes.forEach(function (q) {
+    var me = (S.staff || []).filter(function (x) { return x.name === S.user.name; })[0], myTeam = me && me.team, myTeams = myTeam === "vip" ? ["vip", "floor"] : [myTeam];
+    S.quizzes.filter(function (q) { return !q.team || !myTeam || myTeams.indexOf(q.team) >= 0; }).forEach(function (q) {
       var mine = R.filter(function (r) { return r.quizId === q.id; }), l = mine.length ? mine[mine.length - 1] : null;
       var pill = l ? '<span class="pill ' + (l.score >= C.PASS_MARK ? "pass" : "fail") + '">' + l.score + '</span>' : '<span class="pill none">Belum</span>';
       h += '<div class="quiz-row" data-id="' + esc(q.id) + '"><div><div class="t">' + esc(q.title) + '</div><div class="s">' + esc(q.subtitle || "") + ' \u00B7 ' + q.questions.length + ' soal</div></div>' + pill + '</div>';

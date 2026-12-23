@@ -1,153 +1,24 @@
 {
  "quizzes": [
   {
-   "id": "product-knowledge-1",
-   "title": "Product Knowledge #1",
-   "subtitle": "Bar dan produk Cangga",
+   "id": "product-knowledge-bar-1",
+   "team": "bar",
+   "title": "Product Knowledge: Bar Team",
+   "subtitle": "Spec, teknik dan produk bar",
    "date": "2026-12-23",
    "questions": [
     {
-     "id": "pk01",
-     "section": "Menu and service",
-     "q": "One single pour is how many ml?",
+     "id": "bar12",
+     "section": "Cocktail specs",
+     "q": "Mojito: how much soda goes on top?",
      "options": [
-      "30 ml",
-      "20 ml",
-      "45 ml",
-      "60 ml"
-     ],
-     "answer": 0,
-     "why": "A single is a 30 ml pour."
-    },
-    {
-     "id": "pk02",
-     "section": "Menu and service",
-     "q": "About how many pours are in one bottle?",
-     "options": [
-      "About 22",
-      "About 12",
-      "About 16",
-      "About 30"
-     ],
-     "answer": 0,
-     "why": "A bottle holds about 22 pours, and costs about the same as 20 singles."
-    },
-    {
-     "id": "pk03",
-     "section": "Menu and service",
-     "q": "How does a double compare with two singles?",
-     "options": [
-      "A double costs less than two singles",
-      "Exactly the same price",
-      "A double costs more",
-      "Doubles are not sold"
-     ],
-     "answer": 0,
-     "why": "Double is priced below two singles, so it is the better deal."
-    },
-    {
-     "id": "pk04",
-     "section": "Menu and service",
-     "q": "What does ++ after a price mean?",
-     "options": [
-      "Plus 8% service charge and 10% tax",
-      "Plus 10% service only",
-      "Plus 5% tax",
-      "Happy hour price"
-     ],
-     "answer": 0,
-     "why": "Menu prices are plus 8% service charge and 10% tax. Say it before the guest asks."
-    },
-    {
-     "id": "pk05",
-     "section": "Menu and service",
-     "q": "The bottle must reach the table within...",
-     "options": [
-      "5 minutes",
-      "3 minutes",
-      "10 minutes",
-      "15 minutes"
-     ],
-     "answer": 0,
-     "why": "Condiments, glass and ice arrive first. The bottle follows within 5 minutes."
-    },
-    {
-     "id": "pk06",
-     "section": "Menu and service",
-     "q": "What comes with a 750 ml bottle as mixers?",
-     "options": [
-      "4 canned sodas (no Red Bull) or 1 juice pitcher",
-      "2 Red Bull",
-      "6 canned sodas",
-      "No mixers"
-     ],
-     "answer": 0,
-     "why": "4 canned sodas, can be mixed, no Red Bull. Or one juice pitcher."
-    },
-    {
-     "id": "pk07",
-     "section": "Wine",
-     "q": "How many ml is one glass of wine?",
-     "options": [
-      "125 ml",
-      "100 ml",
       "150 ml",
-      "175 ml"
+      "60 ml",
+      "90 ml",
+      "120 ml"
      ],
-     "answer": 0,
-     "why": "125 ml, so six glasses per bottle."
-    },
-    {
-     "id": "pk08",
-     "section": "Spirits",
-     "q": "What is our house pour vodka?",
-     "options": [
-      "Absolut",
-      "Cîroc",
-      "Belvedere",
-      "Grey Goose"
-     ],
-     "answer": 0,
-     "why": "Absolut is the house vodka."
-    },
-    {
-     "id": "pk09",
-     "section": "Spirits",
-     "q": "Which gin is infused with cucumber and rose?",
-     "options": [
-      "Hendrick's",
-      "Beefeater",
-      "Bombay Sapphire",
-      "Gordon's"
-     ],
-     "answer": 0,
-     "why": "Hendrick's from Scotland. Serve it with cucumber."
-    },
-    {
-     "id": "pk10",
-     "section": "Spirits",
-     "q": "What is our house pour tequila?",
-     "options": [
-      "Olmeca Altos Plata",
-      "Don Julio Blanco",
-      "Patrón Reposado",
-      "La Piña"
-     ],
-     "answer": 0,
-     "why": "Olmeca Altos Plata, 100% agave from Jalisco."
-    },
-    {
-     "id": "pk11",
-     "section": "Spirits",
-     "q": "What is our house pour whisky?",
-     "options": [
-      "Jim Beam White",
-      "Jameson",
-      "Bulleit",
-      "Chivas Regal 12"
-     ],
-     "answer": 0,
-     "why": "Jim Beam White, a Kentucky bourbon."
+     "answer": 3,
+     "why": "Mojito: Bacardi 45, lime 15, syrup 15, mint, soda 120."
     },
     {
      "id": "pk12",
@@ -163,43 +34,30 @@
      "why": "Jameson is Irish, triple distilled, light and smooth."
     },
     {
-     "id": "pk13",
-     "section": "Spirits",
-     "q": "What is a Reposado tequila?",
+     "id": "bar04",
+     "section": "Cocktail specs",
+     "q": "Espresso Martini: how much Absolut and Kahlúa?",
      "options": [
-      "Rested in oak for 2 to 12 months",
-      "Never aged",
-      "Aged 1 to 3 years",
-      "Flavored with coconut"
+      "Absolut 60 ml, Kahlúa 15 ml",
+      "Absolut 30 ml, Kahlúa 30 ml",
+      "Absolut 45 ml, Kahlúa 20 ml",
+      "Absolut 45 ml, Kahlúa 30 ml"
      ],
-     "answer": 0,
-     "why": "Reposado rests in oak 2 to 12 months. Smoother, with vanilla and caramel."
+     "answer": 2,
+     "why": "Absolut 45, Kahlúa 20, coffee and 10 ml syrup, shaken hard."
     },
     {
-     "id": "pk14",
-     "section": "Spirits",
-     "q": "Which tequila style is aged 1 to 3 years and made for sipping?",
+     "id": "pk05",
+     "section": "Menu and service",
+     "q": "The bottle must reach the table within...",
      "options": [
-      "Añejo",
-      "Blanco",
-      "Reposado",
-      "Plata"
+      "5 minutes",
+      "3 minutes",
+      "10 minutes",
+      "15 minutes"
      ],
      "answer": 0,
-     "why": "Añejo: rich, round and warm."
-    },
-    {
-     "id": "pk15",
-     "section": "Spirits",
-     "q": "How is Hennessy VSOP sold?",
-     "options": [
-      "By the bottle only",
-      "By single pour",
-      "By the shot",
-      "By the pitcher"
-     ],
-     "answer": 0,
-     "why": "Hennessy VSOP is on the menu as a bottle only, 5.4M."
+     "why": "Condiments, glass and ice arrive first. The bottle follows within 5 minutes."
     },
     {
      "id": "pk16",
@@ -215,160 +73,121 @@
      "why": "La Piña is for cocktails and promoter bottles only, not sold by the pour."
     },
     {
-     "id": "pk17",
-     "section": "Wine",
-     "q": "Which one is true?",
+     "id": "pk14",
+     "section": "Spirits",
+     "q": "Which tequila style is aged 1 to 3 years and made for sipping?",
      "options": [
-      "Champagne is made bubbly in the bottle, prosecco in a tank",
-      "Prosecco is made in the bottle",
-      "Champagne is always sweet",
-      "Extra Dry means no sugar"
+      "Añejo",
+      "Blanco",
+      "Reposado",
+      "Plata"
      ],
      "answer": 0,
-     "why": "Champagne: bubbles made in the bottle, toasty and complex. Prosecco: tank, fresh and fruity. Extra Dry is actually a little sweeter than Brut."
+     "why": "Añejo: rich, round and warm."
     },
     {
-     "id": "pk18",
-     "section": "Cocktails",
-     "q": "What goes into a Negroni?",
+     "id": "pk04",
+     "section": "Menu and service",
+     "q": "What does ++ after a price mean?",
      "options": [
-      "Gin, Campari, sweet vermouth",
-      "Vodka, Aperol, soda",
-      "Rum, lime, mint",
-      "Tequila, lime, Cointreau"
+      "Plus 8% service charge and 10% tax",
+      "Plus 10% service only",
+      "Plus 5% tax",
+      "Happy hour price"
      ],
      "answer": 0,
-     "why": "Equal parts gin, Campari and sweet vermouth. Bitter, sweet and strong."
+     "why": "Menu prices are plus 8% service charge and 10% tax. Say it before the guest asks."
     },
     {
-     "id": "pk19",
-     "section": "Cocktails",
-     "q": "What is in an Aperol Spritz?",
+     "id": "bar06",
+     "section": "Cocktail specs",
+     "q": "Margarita: which tequila is the bigger pour?",
      "options": [
-      "Aperol, Albaluna Cuvée, soda",
-      "Campari, tonic, lime",
-      "Aperol, vodka, orange juice",
-      "Aperol, gin, soda"
+      "Altos 45 ml only",
+      "La Piña 45 ml only",
+      "La Piña 30 ml, Altos 15 ml",
+      "Altos 30 ml, La Piña 15 ml"
      ],
-     "answer": 0,
-     "why": "Aperol, sparkling Albaluna Cuvée and soda. Light and bittersweet."
+     "answer": 2,
+     "why": "Margarita: Altos 15, La Piña 30, Cointreau 15, lime 20, syrup 10."
     },
     {
-     "id": "pk20",
-     "section": "Cocktails",
-     "q": "Which cocktail comes with sparkling wine on the side?",
+     "id": "bar09",
+     "section": "Cocktail specs",
+     "q": "Peach Negroni: how much Campari goes in?",
      "options": [
-      "Pornstar Martini",
-      "Espresso Martini",
-      "Cosmopolitan",
-      "Daiquiri"
+      "30 ml",
+      "20 ml",
+      "15 ml",
+      "10 ml"
      ],
-     "answer": 0,
-     "why": "Pornstar Martini: passion fruit, vanilla and a shot of sparkling on the side."
+     "answer": 2,
+     "why": "Peach Negroni: Beefeater 30, Campari 15, Rosso 15, Bols Peach 20. The classic Negroni has 30 of each."
     },
     {
-     "id": "pk21",
-     "section": "Cocktails",
-     "q": "Which spirit and liqueur make our Espresso Martini?",
+     "id": "pk13",
+     "section": "Spirits",
+     "q": "What is a Reposado tequila?",
      "options": [
-      "Absolut and Kahlúa",
-      "Beefeater and Campari",
-      "Bacardi and Cointreau",
-      "Jim Beam and Baileys"
+      "Rested in oak for 2 to 12 months",
+      "Never aged",
+      "Aged 1 to 3 years",
+      "Flavored with coconut"
      ],
      "answer": 0,
-     "why": "Absolut vodka, Kahlúa coffee liqueur and coffee, shaken hard."
+     "why": "Reposado rests in oak 2 to 12 months. Smoother, with vanilla and caramel."
     },
     {
-     "id": "pk22",
-     "section": "Cocktails",
-     "q": "What gives a Moscow Mule its spice?",
+     "id": "pk01",
+     "section": "Menu and service",
+     "q": "One single pour is how many ml?",
      "options": [
-      "Ginger beer",
-      "Tonic water",
-      "Ginger ale",
-      "Cola"
+      "30 ml",
+      "20 ml",
+      "45 ml",
+      "60 ml"
      ],
      "answer": 0,
-     "why": "Ginger beer. By the way, we do not sell ginger ale."
+     "why": "A single is a 30 ml pour."
     },
     {
-     "id": "pk23",
-     "section": "Cocktails",
-     "q": "How many drinks are in a 750 ml pitcher?",
+     "id": "bar19",
+     "section": "Cocktail specs",
+     "q": "Pornstar Martini: how much passion fruit juice and lime?",
      "options": [
-      "5",
-      "3",
-      "8",
-      "10"
+      "Juice 30 ml, lime 10 ml",
+      "Juice 30 ml, lime 15 ml",
+      "Juice 45 ml, lime 15 ml",
+      "Juice 15 ml, lime 30 ml"
      ],
-     "answer": 0,
-     "why": "A 750 ml pitcher is 5 drinks, the easy answer for a group of five."
+     "answer": 1,
+     "why": "Pornstar Martini: Absolut 45, passion fruit juice 30, vanilla syrup 10, lime 15, Passoã 10, topped with 45 ml Albaluna sparkling."
     },
     {
-     "id": "pk24",
-     "section": "Prices",
-     "q": "Cîroc, single pour (K ++)?",
+     "id": "pk31",
+     "section": "Real guests",
+     "q": "How do we describe a drink in three sentences?",
      "options": [
-      "140K",
-      "105K",
-      "120K",
-      "165K"
+      "What it is, how it tastes, what next",
+      "Price, brand, size",
+      "Origin, ABV, cost",
+      "Name, glass, garnish"
      ],
      "answer": 0,
-     "why": "Cîroc single is 140K."
+     "why": "What it is, how it tastes, and the best way to drink it or one step up."
     },
     {
-     "id": "pk25",
-     "section": "Prices",
-     "q": "Don Julio Blanco, single pour (K ++)?",
+     "id": "pk10",
+     "section": "Spirits",
+     "q": "What is our house pour tequila?",
      "options": [
-      "165K",
-      "120K",
-      "150K",
-      "190K"
+      "Olmeca Altos Plata",
+      "Don Julio Blanco",
+      "Patrón Reposado",
+      "La Piña"
      ],
      "answer": 0,
-     "why": "Don Julio Blanco single is 165K. Reposado is 190K."
-    },
-    {
-     "id": "pk26",
-     "section": "Prices",
-     "q": "Shot Tour: how many shots and what price?",
-     "options": [
-      "6 shots, 600K",
-      "4 shots, 400K",
-      "6 shots, 450K",
-      "8 shots, 800K"
-     ],
-     "answer": 0,
-     "why": "Shot Tour is six shots for a flat 600K, and can be mixed too."
-    },
-    {
-     "id": "pk27",
-     "section": "Prices",
-     "q": "Mojito pitcher (K ++)?",
-     "options": [
-      "560K",
-      "660K",
-      "730K",
-      "180K"
-     ],
-     "answer": 0,
-     "why": "Mojito and Daiquiri pitchers are 560K. Long Island 660K, Margarita 730K."
-    },
-    {
-     "id": "pk28",
-     "section": "Prices",
-     "q": "Heineken can (K ++)?",
-     "options": [
-      "80K",
-      "70K",
-      "110K",
-      "40K"
-     ],
-     "answer": 0,
-     "why": "Heineken can 80K. Bintang can 70K. Budweiser and Corona 110K."
+     "why": "Olmeca Altos Plata, 100% agave from Jalisco."
     },
     {
      "id": "pk29",
@@ -384,6 +203,201 @@
      "why": "Light, fruity and easy: Pineapple Daiquiri 140K, Aperol Spritz 130K or Pornstar Martini 150K. Negroni, Old Fashioned and Long Island are strong."
     },
     {
+     "id": "pk22",
+     "section": "Cocktails",
+     "q": "What gives a Moscow Mule its spice?",
+     "options": [
+      "Ginger beer",
+      "Tonic water",
+      "Ginger ale",
+      "Cola"
+     ],
+     "answer": 0,
+     "why": "Ginger beer. By the way, we do not sell ginger ale."
+    },
+    {
+     "id": "pk06",
+     "section": "Menu and service",
+     "q": "What comes with a 750 ml bottle as mixers?",
+     "options": [
+      "4 canned sodas (no Red Bull) or 1 juice pitcher",
+      "2 Red Bull",
+      "6 canned sodas",
+      "No mixers"
+     ],
+     "answer": 0,
+     "why": "4 canned sodas, can be mixed, no Red Bull. Or one juice pitcher."
+    },
+    {
+     "id": "pk23",
+     "section": "Cocktails",
+     "q": "How many drinks are in a 750 ml pitcher?",
+     "options": [
+      "5",
+      "3",
+      "8",
+      "10"
+     ],
+     "answer": 0,
+     "why": "A 750 ml pitcher is 5 drinks, the easy answer for a group of five."
+    },
+    {
+     "id": "pk09",
+     "section": "Spirits",
+     "q": "Which gin is infused with cucumber and rose?",
+     "options": [
+      "Hendrick's",
+      "Beefeater",
+      "Bombay Sapphire",
+      "Gordon's"
+     ],
+     "answer": 0,
+     "why": "Hendrick's from Scotland. Serve it with cucumber."
+    },
+    {
+     "id": "bar02",
+     "section": "Cocktail specs",
+     "q": "Which vermouth goes into a Martini, and which into a Negroni?",
+     "options": [
+      "Rosso in both",
+      "Dry in both",
+      "Rosso in the Martini, Dry in the Negroni",
+      "Dry in the Martini, Rosso in the Negroni"
+     ],
+     "answer": 3,
+     "why": "We stock Cinzano Dry and Cinzano Rosso. Martini uses Dry, Negroni uses Rosso (the sweet vermouth)."
+    },
+    {
+     "id": "bar05",
+     "section": "Cocktail specs",
+     "q": "Daiquiri: which spec is right?",
+     "options": [
+      "Bacardi 60 ml, lime 20 ml, syrup 10 ml",
+      "Bacardi 45 ml, lime 20 ml, syrup 10 ml",
+      "Bacardi 45 ml, lime 10 ml, syrup 20 ml",
+      "Bacardi 30 ml, lime 20 ml, syrup 15 ml"
+     ],
+     "answer": 1,
+     "why": "Bacardi Carta Blanca 45, lime 20, syrup 10. Shaken. Simple, fresh, balanced."
+    },
+    {
+     "id": "bar08",
+     "section": "Cocktail specs",
+     "q": "Cosmopolitan: how much cranberry and Cointreau?",
+     "options": [
+      "Cranberry 25 ml, Cointreau 30 ml",
+      "Cranberry 25 ml, Cointreau 15 ml",
+      "Cranberry 45 ml, Cointreau 15 ml",
+      "Cranberry 15 ml, Cointreau 25 ml"
+     ],
+     "answer": 1,
+     "why": "Cosmopolitan: Absolut 45, Cointreau 15, cranberry 25, lime 10, syrup 5."
+    },
+    {
+     "id": "bar01",
+     "section": "Cocktail specs",
+     "q": "A Martini is Beefeater 45 ml plus how much dry vermouth?",
+     "options": [
+      "15 ml",
+      "5 ml",
+      "10 ml",
+      "20 ml"
+     ],
+     "answer": 2,
+     "why": "Martini: Beefeater 45 ml, dry vermouth 10 ml. Dry, clean and aromatic."
+    },
+    {
+     "id": "pk02",
+     "section": "Menu and service",
+     "q": "About how many pours are in one bottle?",
+     "options": [
+      "About 22",
+      "About 12",
+      "About 16",
+      "About 30"
+     ],
+     "answer": 0,
+     "why": "A bottle holds about 22 pours, and costs about the same as 20 singles."
+    },
+    {
+     "id": "pk17",
+     "section": "Wine",
+     "q": "Which one is true?",
+     "options": [
+      "Champagne is made bubbly in the bottle, prosecco in a tank",
+      "Prosecco is made in the bottle",
+      "Champagne is always sweet",
+      "Extra Dry means no sugar"
+     ],
+     "answer": 0,
+     "why": "Champagne: bubbles made in the bottle, toasty and complex. Prosecco: tank, fresh and fruity. Extra Dry is actually a little sweeter than Brut."
+    },
+    {
+     "id": "bar14",
+     "section": "Cocktail specs",
+     "q": "Aperol Spritz: how much Albaluna Cuvée?",
+     "options": [
+      "30 ml",
+      "120 ml",
+      "60 ml",
+      "90 ml"
+     ],
+     "answer": 2,
+     "why": "Aperol Spritz: Aperol 30, Albaluna Cuvée 60, soda 90."
+    },
+    {
+     "id": "bar18",
+     "section": "Technique",
+     "q": "How is a Negroni served?",
+     "options": [
+      "Coupe glass, chilled, with dried lime",
+      "Artisan rock glass, on an ice block, with an orange peel twist",
+      "Martini glass, straight up, with an olive",
+      "Highball glass, with crushed ice and mint"
+     ],
+     "answer": 1,
+     "why": "Negroni: Beefeater 30, Campari 30, sweet vermouth 30. Stirred, in an artisan rock glass over an ice block, with an orange peel twist."
+    },
+    {
+     "id": "both01",
+     "section": "Menu and service",
+     "q": "What do we use for a gin and tonic?",
+     "options": [
+      "Schweppes tonic only, well chilled, lots of ice",
+      "Soda water with a slice of lemon",
+      "Any tonic in stock, served at room temperature",
+      "Schweppes tonic, served with no ice"
+     ],
+     "answer": 0,
+     "why": "Gin and tonic: Schweppes only, well chilled, with lots of ice."
+    },
+    {
+     "id": "bar15",
+     "section": "Cocktail specs",
+     "q": "Long Island: how many spirits, and how much of each?",
+     "options": [
+      "Five spirits, 15 ml each",
+      "Three spirits, 20 ml each",
+      "Four spirits, 30 ml each",
+      "Four spirits, 15 ml each"
+     ],
+     "answer": 3,
+     "why": "Long Island: Absolut, Bacardi, La Piña and Beefeater at 15 ml each, plus lime and 60 ml cola."
+    },
+    {
+     "id": "bar11",
+     "section": "Cocktail specs",
+     "q": "Dirty Martini: how much olive juice and dry vermouth?",
+     "options": [
+      "Olive juice 12 ml, dry vermouth 5 ml",
+      "Olive juice 5 ml, dry vermouth 12 ml",
+      "Olive juice 20 ml, dry vermouth 10 ml",
+      "Olive juice 12 ml, dry vermouth 10 ml"
+     ],
+     "answer": 0,
+     "why": "Dirty Martini: Absolut 50, dry vermouth 5, olive juice 12. Hard shaken, chilled and salty, 3 olives. The classic Martini uses 10 ml vermouth."
+    },
+    {
      "id": "pk30",
      "section": "Real guests",
      "q": "Six friends celebrate a birthday and want to share. Best offer?",
@@ -397,6 +411,639 @@
      "why": "For groups, bottle, pitcher or Shot Tour is the better deal. Say that."
     },
     {
+     "id": "bar16",
+     "section": "Cocktail specs",
+     "q": "Lychee Martini: how much lychee liqueur and lychee juice?",
+     "options": [
+      "Liqueur 20 ml, juice 20 ml",
+      "Liqueur 10 ml, juice 30 ml",
+      "Liqueur 15 ml, juice 10 ml",
+      "Liqueur 10 ml, juice 15 ml"
+     ],
+     "answer": 3,
+     "why": "Lychee Martini: Absolut 45, lychee liqueur 10, lemon juice 20, lychee juice 15. Shaken, one lychee as garnish. Sweet and creamy."
+    },
+    {
+     "id": "pk03",
+     "section": "Menu and service",
+     "q": "How does a double compare with two singles?",
+     "options": [
+      "A double costs less than two singles",
+      "Exactly the same price",
+      "A double costs more",
+      "Doubles are not sold"
+     ],
+     "answer": 0,
+     "why": "Double is priced below two singles, so it is the better deal."
+    },
+    {
+     "id": "bar10",
+     "section": "Cocktail specs",
+     "q": "Old Fashioned: how much Jim Beam goes in?",
+     "options": [
+      "30 ml",
+      "60 ml",
+      "45 ml",
+      "50 ml"
+     ],
+     "answer": 3,
+     "why": "Old Fashioned: Jim Beam 50 ml, Angostura and 5 ml syrup. Whisky forward, a touch sweet."
+    },
+    {
+     "id": "pk07",
+     "section": "Wine",
+     "q": "How many ml is one glass of wine?",
+     "options": [
+      "125 ml",
+      "100 ml",
+      "150 ml",
+      "175 ml"
+     ],
+     "answer": 0,
+     "why": "125 ml, so six glasses per bottle."
+    },
+    {
+     "id": "bar13",
+     "section": "Cocktail specs",
+     "q": "Moscow Mule: how much ginger beer?",
+     "options": [
+      "45 ml",
+      "120 ml",
+      "90 ml",
+      "60 ml"
+     ],
+     "answer": 2,
+     "why": "Moscow Mule: Absolut 45, lime 10, ginger beer 90, mint. We use ginger beer, never ginger ale."
+    },
+    {
+     "id": "bar03",
+     "section": "Technique",
+     "q": "Which of these is stirred, not shaken?",
+     "options": [
+      "Daiquiri",
+      "Martini",
+      "Pornstar Martini",
+      "Espresso Martini"
+     ],
+     "answer": 1,
+     "why": "The Martini is stirred. The Daiquiri is shaken, and the Espresso Martini is shaken hard for its foamy top."
+    },
+    {
+     "id": "bar07",
+     "section": "Cocktail specs",
+     "q": "How is the tequila split in a Passion Fruit Margarita?",
+     "options": [
+      "Altos 15 ml and La Piña 30 ml",
+      "Altos 30 ml and La Piña 15 ml",
+      "Altos 45 ml only",
+      "Altos 22 ml and La Piña 22 ml"
+     ],
+     "answer": 3,
+     "why": "Passion Fruit Margarita: Altos 22, La Piña 22, passion fruit juice 20, Passoã 10, syrup 10. The classic Margarita is 15 and 30, so do not mix them up."
+    },
+    {
+     "id": "bar17",
+     "section": "Pitchers",
+     "q": "Mojito pitcher, 750 ml: how much Bacardi and soda?",
+     "options": [
+      "Bacardi 300 ml, soda 225 ml",
+      "Bacardi 225 ml, soda 120 ml",
+      "Bacardi 450 ml, soda 300 ml",
+      "Bacardi 225 ml, soda 300 ml"
+     ],
+     "answer": 3,
+     "why": "Mojito pitcher: Bacardi 225 (5 × 45 ml), syrup 50, lime juice 100, soda 300, 25 lime and 25 mint leaves. Built with ice."
+    },
+    {
+     "id": "bar20",
+     "section": "Cocktail specs",
+     "q": "Which pair of cocktails both use 15 ml Cointreau?",
+     "options": [
+      "Espresso Martini and Old Fashioned",
+      "Negroni and Old Fashioned",
+      "Daiquiri and Mojito",
+      "Margarita and Cosmopolitan"
+     ],
+     "answer": 3,
+     "why": "Cointreau is the clean orange peel in sours: Margarita and Cosmopolitan."
+    }
+   ]
+  },
+  {
+   "id": "product-knowledge-floor-1",
+   "team": "floor",
+   "title": "Product Knowledge: Floor Team",
+   "subtitle": "Menu, harga dan cara jual",
+   "date": "2026-12-23",
+   "questions": [
+    {
+     "id": "flr09",
+     "section": "Wine",
+     "q": "Albaluna Cuvée: price by the glass?",
+     "options": [
+      "105K",
+      "85K",
+      "125K",
+      "95K"
+     ],
+     "answer": 3,
+     "why": "Albaluna Cuvée: Spumante Extra Dry, light and fruity. Glass 95K, bottle 970K."
+    },
+    {
+     "id": "flr06",
+     "section": "Prices",
+     "q": "Jägerbomb: what is in it, and what is the price?",
+     "options": [
+      "Jägermeister and Sprite, 120K",
+      "Jägermeister and cola, 105K",
+      "Jägermeister dropped into Red Bull, 70K",
+      "Jägermeister dropped into Red Bull, 120K"
+     ],
+     "answer": 3,
+     "why": "Jägerbomb is Jägermeister dropped into Red Bull, 120K ++."
+    },
+    {
+     "id": "pk12",
+     "section": "Spirits",
+     "q": "Which of these is an Irish whiskey?",
+     "options": [
+      "Jameson",
+      "Jack Daniel's",
+      "Monkey Shoulder",
+      "Bulleit"
+     ],
+     "answer": 0,
+     "why": "Jameson is Irish, triple distilled, light and smooth."
+    },
+    {
+     "id": "flr07",
+     "section": "Prices",
+     "q": "Juice by the glass and by the pitcher (K ++)?",
+     "options": [
+      "50K and 180K",
+      "40K and 150K",
+      "40K and 180K",
+      "50K and 250K"
+     ],
+     "answer": 0,
+     "why": "Juice glass 50K, pitcher 180K. Orange, Apple, Pineapple, Cranberry, Lemon, Lime."
+    },
+    {
+     "id": "pk06",
+     "section": "Menu and service",
+     "q": "What comes with a 750 ml bottle as mixers?",
+     "options": [
+      "4 canned sodas (no Red Bull) or 1 juice pitcher",
+      "2 Red Bull",
+      "6 canned sodas",
+      "No mixers"
+     ],
+     "answer": 0,
+     "why": "4 canned sodas, can be mixed, no Red Bull. Or one juice pitcher."
+    },
+    {
+     "id": "flr05",
+     "section": "Selling",
+     "q": "A guest wants a Shot Tour with Jägermeister and Baileys. Is that possible?",
+     "options": [
+      "Yes, but each shot is priced separately",
+      "Yes: six shots, flat 600K, can be mixed",
+      "No, Shot Tour is house pours only",
+      "Yes, but only one spirit for all six"
+     ],
+     "answer": 1,
+     "why": "Shot Tour is 6 shots at a flat 600K. Choose from the house pours plus Jägermeister Ice Cold, Ricard and Baileys."
+    },
+    {
+     "id": "flr15",
+     "section": "Prices",
+     "q": "Which of our pitchers is the most expensive?",
+     "options": [
+      "Long Island, 660K",
+      "Mojito, 560K",
+      "Margarita, 730K",
+      "Daiquiri, 560K"
+     ],
+     "answer": 2,
+     "why": "Margarita 730K, Long Island 660K, Mojito and Daiquiri 560K. Each pitcher is 5 drinks."
+    },
+    {
+     "id": "flr13",
+     "section": "Spirits",
+     "q": "A guest wants to sip tequila: no shots, no salt and lime. What do you offer?",
+     "options": [
+      "La Piña on the rocks",
+      "Olmeca Altos Plata as a shot",
+      "Don Julio Reposado, neat",
+      "1800 Coconut with soda"
+     ],
+     "answer": 2,
+     "why": "Reposado is smooth with vanilla and caramel, made to be sipped. La Piña is for cocktails and promoter bottles only."
+    },
+    {
+     "id": "pk17",
+     "section": "Wine",
+     "q": "Which one is true?",
+     "options": [
+      "Champagne is made bubbly in the bottle, prosecco in a tank",
+      "Prosecco is made in the bottle",
+      "Champagne is always sweet",
+      "Extra Dry means no sugar"
+     ],
+     "answer": 0,
+     "why": "Champagne: bubbles made in the bottle, toasty and complex. Prosecco: tank, fresh and fruity. Extra Dry is actually a little sweeter than Brut."
+    },
+    {
+     "id": "pk05",
+     "section": "Menu and service",
+     "q": "The bottle must reach the table within...",
+     "options": [
+      "5 minutes",
+      "3 minutes",
+      "10 minutes",
+      "15 minutes"
+     ],
+     "answer": 0,
+     "why": "Condiments, glass and ice arrive first. The bottle follows within 5 minutes."
+    },
+    {
+     "id": "pk30",
+     "section": "Real guests",
+     "q": "Six friends celebrate a birthday and want to share. Best offer?",
+     "options": [
+      "A bottle with mixers, a pitcher or a Shot Tour",
+      "Six single Clase Azul",
+      "Six glasses of wine",
+      "Six Red Bull"
+     ],
+     "answer": 0,
+     "why": "For groups, bottle, pitcher or Shot Tour is the better deal. Say that."
+    },
+    {
+     "id": "pk22",
+     "section": "Cocktails",
+     "q": "What gives a Moscow Mule its spice?",
+     "options": [
+      "Ginger beer",
+      "Tonic water",
+      "Ginger ale",
+      "Cola"
+     ],
+     "answer": 0,
+     "why": "Ginger beer. By the way, we do not sell ginger ale."
+    },
+    {
+     "id": "flr20",
+     "section": "Real guests",
+     "q": "A guest says: \"I only drink wine.\" What is the best approach?",
+     "options": [
+      "Ask red or white, offer a glass first, then the bottle for the table",
+      "Read out all eight wines",
+      "Suggest an Aperol Spritz instead",
+      "Offer the most expensive bottle first"
+     ],
+     "answer": 0,
+     "why": "A glass is 125 ml, six per bottle. Start small, then offer the bottle if the table likes it."
+    },
+    {
+     "id": "pk04",
+     "section": "Menu and service",
+     "q": "What does ++ after a price mean?",
+     "options": [
+      "Plus 8% service charge and 10% tax",
+      "Plus 10% service only",
+      "Plus 5% tax",
+      "Happy hour price"
+     ],
+     "answer": 0,
+     "why": "Menu prices are plus 8% service charge and 10% tax. Say it before the guest asks."
+    },
+    {
+     "id": "pk09",
+     "section": "Spirits",
+     "q": "Which gin is infused with cucumber and rose?",
+     "options": [
+      "Hendrick's",
+      "Beefeater",
+      "Bombay Sapphire",
+      "Gordon's"
+     ],
+     "answer": 0,
+     "why": "Hendrick's from Scotland. Serve it with cucumber."
+    },
+    {
+     "id": "flr04",
+     "section": "Prices",
+     "q": "Which pair of beers are both 110K ++?",
+     "options": [
+      "Bintang and Corona",
+      "Budweiser and Corona",
+      "Heineken can and Budweiser",
+      "Bintang and Heineken can"
+     ],
+     "answer": 1,
+     "why": "Budweiser and Corona 110K. Heineken can 80K. Bintang can 70K."
+    },
+    {
+     "id": "pk13",
+     "section": "Spirits",
+     "q": "What is a Reposado tequila?",
+     "options": [
+      "Rested in oak for 2 to 12 months",
+      "Never aged",
+      "Aged 1 to 3 years",
+      "Flavored with coconut"
+     ],
+     "answer": 0,
+     "why": "Reposado rests in oak 2 to 12 months. Smoother, with vanilla and caramel."
+    },
+    {
+     "id": "pk02",
+     "section": "Menu and service",
+     "q": "About how many pours are in one bottle?",
+     "options": [
+      "About 22",
+      "About 12",
+      "About 16",
+      "About 30"
+     ],
+     "answer": 0,
+     "why": "A bottle holds about 22 pours, and costs about the same as 20 singles."
+    },
+    {
+     "id": "pk29",
+     "section": "Real guests",
+     "q": "A guest says: \"I want something sweet, not too strong.\" Best offer?",
+     "options": [
+      "Pineapple Daiquiri or Aperol Spritz",
+      "Negroni",
+      "Old Fashioned",
+      "Long Island"
+     ],
+     "answer": 0,
+     "why": "Light, fruity and easy: Pineapple Daiquiri 140K, Aperol Spritz 130K or Pornstar Martini 150K. Negroni, Old Fashioned and Long Island are strong."
+    },
+    {
+     "id": "pk01",
+     "section": "Menu and service",
+     "q": "One single pour is how many ml?",
+     "options": [
+      "30 ml",
+      "20 ml",
+      "45 ml",
+      "60 ml"
+     ],
+     "answer": 0,
+     "why": "A single is a 30 ml pour."
+    },
+    {
+     "id": "flr02",
+     "section": "Bottle service",
+     "q": "A guest with a bottle wants Red Bull as the mixer. What is right?",
+     "options": [
+      "Swap one included soda for a Red Bull, free",
+      "Red Bull is not in the included sodas. Offer it as an extra at 70K ++",
+      "Say we cannot serve Red Bull with a bottle",
+      "Red Bull replaces the juice pitcher"
+     ],
+     "answer": 1,
+     "why": "The 4 included sodas can be mixed but never Red Bull. Red Bull is 70K ++ on its own."
+    },
+    {
+     "id": "flr14",
+     "section": "Spirits",
+     "q": "Which tequila is bottle only at 10.2M, with toffee and chocolate notes?",
+     "options": [
+      "Clase Azul Reposado",
+      "Don Julio Reposado",
+      "Don Julio 1942",
+      "Patrón Añejo"
+     ],
+     "answer": 2,
+     "why": "Don Julio 1942 is an Añejo: toffee, chocolate and roasted agave. Clase Azul Reposado is 690K a single."
+    },
+    {
+     "id": "flr03",
+     "section": "Bottle service",
+     "q": "The juice pitcher that comes with a bottle serves how many portions?",
+     "options": [
+      "6",
+      "3",
+      "4",
+      "5"
+     ],
+     "answer": 3,
+     "why": "One juice pitcher is 5 portions. Sold alone it is 180K ++."
+    },
+    {
+     "id": "pk03",
+     "section": "Menu and service",
+     "q": "How does a double compare with two singles?",
+     "options": [
+      "A double costs less than two singles",
+      "Exactly the same price",
+      "A double costs more",
+      "Doubles are not sold"
+     ],
+     "answer": 0,
+     "why": "Double is priced below two singles, so it is the better deal."
+    },
+    {
+     "id": "pk23",
+     "section": "Cocktails",
+     "q": "How many drinks are in a 750 ml pitcher?",
+     "options": [
+      "5",
+      "3",
+      "8",
+      "10"
+     ],
+     "answer": 0,
+     "why": "A 750 ml pitcher is 5 drinks, the easy answer for a group of five."
+    },
+    {
+     "id": "flr18",
+     "section": "Spirits",
+     "q": "A guest wants a bold, spicy, dry bourbon. What do you offer?",
+     "options": [
+      "Jack Daniel's No.7",
+      "Jim Beam White",
+      "Jameson",
+      "Bulleit Bourbon"
+     ],
+     "answer": 3,
+     "why": "Bulleit is high rye: spicy, bold and dry, 150K. Jim Beam is vanilla and caramel. Jack Daniel's is smooth, toasty and sweet."
+    },
+    {
+     "id": "pk07",
+     "section": "Wine",
+     "q": "How many ml is one glass of wine?",
+     "options": [
+      "125 ml",
+      "100 ml",
+      "150 ml",
+      "175 ml"
+     ],
+     "answer": 0,
+     "why": "125 ml, so six glasses per bottle."
+    },
+    {
+     "id": "pk16",
+     "section": "Spirits",
+     "q": "La Piña tequila is...",
+     "options": [
+      "For cocktails and promoter bottles only",
+      "Sold by the single pour",
+      "Our luxury tequila",
+      "A coconut tequila"
+     ],
+     "answer": 0,
+     "why": "La Piña is for cocktails and promoter bottles only, not sold by the pour."
+    },
+    {
+     "id": "flr01",
+     "section": "Selling",
+     "q": "A table of six wants bottles. Which menu do you hand them?",
+     "options": [
+      "The Table menu",
+      "The Cigar menu",
+      "The A5 Bar menu",
+      "The Shisha menu"
+     ],
+     "answer": 0,
+     "why": "The Table menu lists bottles by brand, selected cocktails and pitchers. Every bottle comes with its mixers."
+    },
+    {
+     "id": "pk10",
+     "section": "Spirits",
+     "q": "What is our house pour tequila?",
+     "options": [
+      "Olmeca Altos Plata",
+      "Don Julio Blanco",
+      "Patrón Reposado",
+      "La Piña"
+     ],
+     "answer": 0,
+     "why": "Olmeca Altos Plata, 100% agave from Jalisco."
+    },
+    {
+     "id": "both01",
+     "section": "Menu and service",
+     "q": "What do we use for a gin and tonic?",
+     "options": [
+      "Schweppes tonic only, well chilled, lots of ice",
+      "Soda water with a slice of lemon",
+      "Any tonic in stock, served at room temperature",
+      "Schweppes tonic, served with no ice"
+     ],
+     "answer": 0,
+     "why": "Gin and tonic: Schweppes only, well chilled, with lots of ice."
+    },
+    {
+     "id": "flr17",
+     "section": "Spirits",
+     "q": "Which gin has 10 botanicals and is light, floral and easy to like?",
+     "options": [
+      "Bombay Sapphire",
+      "Hendrick's",
+      "Beefeater",
+      "Absolut"
+     ],
+     "answer": 0,
+     "why": "Bombay Sapphire 120K single. Beefeater is the classic juniper and citrus house pour. Hendrick's is infused with cucumber and rose."
+    },
+    {
+     "id": "flr10",
+     "section": "Wine",
+     "q": "Mouton Cadet Rouge: glass and bottle price?",
+     "options": [
+      "Glass 140K, bottle 720K",
+      "Glass 160K, bottle 750K",
+      "Glass 150K, bottle 775K",
+      "Glass 160K, bottle 900K"
+     ],
+     "answer": 1,
+     "why": "Mouton Cadet Rouge from Bordeaux: smooth, red and black fruit. A safe choice."
+    },
+    {
+     "id": "flr12",
+     "section": "Wine",
+     "q": "A guest wants a zesty white with passion fruit and fresh herbs. What do you offer?",
+     "options": [
+      "Mud House Sauvignon Blanc",
+      "Barbanera Chardonnay",
+      "Santi Pinot Grigio",
+      "Mouton Cadet Rosé"
+     ],
+     "answer": 0,
+     "why": "Mud House from Marlborough, NZ is zesty with passion fruit. Pinot Grigio is lighter, with citrus and green apple. Chardonnay is round."
+    },
+    {
+     "id": "flr16",
+     "section": "Selling",
+     "q": "A guest drinks Cîroc and wants something richer. What is your step up?",
+     "options": [
+      "Absolut, 105K",
+      "Hendrick's, 150K",
+      "Belvedere, 150K",
+      "Grey Goose, 140K"
+     ],
+     "answer": 2,
+     "why": "Belvedere is Polish rye vodka with a rich body and a hint of pepper. Grey Goose is the same price as Cîroc, not a step up."
+    },
+    {
+     "id": "pk14",
+     "section": "Spirits",
+     "q": "Which tequila style is aged 1 to 3 years and made for sipping?",
+     "options": [
+      "Añejo",
+      "Blanco",
+      "Reposado",
+      "Plata"
+     ],
+     "answer": 0,
+     "why": "Añejo: rich, round and warm."
+    },
+    {
+     "id": "flr11",
+     "section": "Wine",
+     "q": "A guest wants a juicy, soft red under 600K a bottle. What do you offer?",
+     "options": [
+      "BPhR Cabernet Sauvignon, 720K",
+      "Barbanera Chianti, 775K",
+      "Mouton Cadet Rouge, 750K",
+      "Finca Las Moras Malbec, 520K"
+     ],
+     "answer": 3,
+     "why": "Finca Las Moras Malbec from Argentina: plum and dark fruit, juicy and soft. Glass 100K."
+    },
+    {
+     "id": "flr08",
+     "section": "Wine",
+     "q": "Which Champagne is a 2013 vintage at 18M?",
+     "options": [
+      "Dom Pérignon",
+      "Moët & Chandon",
+      "Veuve Clicquot",
+      "Albaluna Prosecco"
+     ],
+     "answer": 0,
+     "why": "Dom Pérignon: fine bubbles, depth, the ultimate toast. Moët is 3.9M and Veuve Clicquot 4.2M."
+    },
+    {
+     "id": "flr19",
+     "section": "Real guests",
+     "q": "A guest loves Negroni but finds it too bitter. What do you offer?",
+     "options": [
+      "Peach Negroni",
+      "Old Fashioned",
+      "Long Island",
+      "Espresso Martini"
+     ],
+     "answer": 0,
+     "why": "Peach Negroni, 160K: a softer, fruity Negroni with Bols Peach."
+    },
+    {
      "id": "pk31",
      "section": "Real guests",
      "q": "How do we describe a drink in three sentences?",
@@ -408,6 +1055,600 @@
      ],
      "answer": 0,
      "why": "What it is, how it tastes, and the best way to drink it or one step up."
+    }
+   ]
+  },
+  {
+   "id": "product-knowledge-vip-1",
+   "team": "vip",
+   "title": "VIP Host: Service Standards",
+   "subtitle": "Service standard dan product knowledge",
+   "date": "2026-12-23",
+   "questions": [
+    {
+     "id": "vip27",
+     "section": "Desk rules",
+     "q": "You need a break while the gate is open. What must you do first?",
+     "options": [
+      "Ask the promoter to watch the desk",
+      "Name your replacement to the Floor SPV. The desk is never empty once the gate is open",
+      "Close the voucher drawer and leave the desk empty",
+      "Tell any staff nearby and go"
+     ],
+     "answer": 1,
+     "why": "After the gate opens someone is always at the desk. Before the gate opens it can be empty, but never leave vouchers behind."
+    },
+    {
+     "id": "vpp15",
+     "section": "Liqueurs and aperitifs",
+     "q": "What is Kahlúa?",
+     "options": [
+      "An Irish cream liqueur",
+      "A coffee liqueur from Mexico",
+      "An aniseed spirit from France",
+      "A bitter orange liqueur from Italy"
+     ],
+     "answer": 1,
+     "why": "Kahlúa is sweet roasted coffee, and it is in our Espresso Martini."
+    },
+    {
+     "id": "vip08",
+     "section": "Promoters",
+     "q": "A guest arrives for a promoter's table. What do you do with the count?",
+     "options": [
+      "Count them as a walk-in",
+      "Count them under your own name",
+      "Do not count them, the promoter counts themselves",
+      "Add +1 under the promoter's name"
+     ],
+     "answer": 3,
+     "why": "Promoter guests are counted +1 under the promoter's name. Walk-ins earn no promoter commission, so the right label matters."
+    },
+    {
+     "id": "vip30",
+     "section": "Farewell",
+     "q": "A happy guest is leaving. What does the VIP Host do at the door?",
+     "options": [
+      "Ask them to book next week with a deposit",
+      "Ask warmly for a good review and invite them to follow our Instagram",
+      "Hand them the bill to settle at the door",
+      "Nothing, the Server already said goodbye"
+     ],
+     "answer": 1,
+     "why": "At the door: thank them by name with \"Bossku\" or \"My lady\", ask for a good review and invite them to follow our Instagram."
+    },
+    {
+     "id": "vip15",
+     "section": "Vouchers",
+     "q": "The OM hands you the vouchers. What do you do before you keep them?",
+     "options": [
+      "Sign the form and put them in the drawer unchecked",
+      "Check the physical vouchers against the form, then write date and promoter name",
+      "Give them to the promoter before check-in",
+      "Count only the first voucher in each pile"
+     ],
+     "answer": 1,
+     "why": "OM or FM issue the vouchers and initial each row. The Host double-checks the physical vouchers against the form, writes date and promoter name, and keeps them at the host desk."
+    },
+    {
+     "id": "vip07",
+     "section": "Reservations",
+     "q": "Which details do you record for a reservation?",
+     "options": [
+      "Name, ID number, deposit amount and promoter",
+      "Name and phone, date and time, pax and table",
+      "Name and pax only",
+      "Phone number and table number only"
+     ],
+     "answer": 1,
+     "why": "Name and phone, date and time, pax, and the table. The Desk Host asks once and notes it, so nobody asks again on the stairs."
+    },
+    {
+     "id": "vpp05",
+     "section": "Rum and tequila",
+     "q": "What is rum made from?",
+     "options": [
+      "Sugarcane juice or molasses",
+      "Fermented agave",
+      "Grapes and cane sugar",
+      "Corn and malted barley"
+     ],
+     "answer": 0,
+     "why": "Rum is made from sugarcane juice or molasses. White is light, dark is rich and aged, spiced rum has vanilla and spice added."
+    },
+    {
+     "id": "vip18",
+     "section": "Vouchers",
+     "q": "A voucher goes missing during the night. What do you do?",
+     "options": [
+      "Ask the Server to punch the comp from memory",
+      "Tell the promoter to settle the bill instead",
+      "Write a replacement and keep quiet",
+      "Tell the OM and ask for a replacement"
+     ],
+     "answer": 3,
+     "why": "Vouchers must not be lost. If one is, ask the OM for more, so the end-of-night balance still adds up."
+    },
+    {
+     "id": "vpp09",
+     "section": "Whisky and cognac",
+     "q": "Blended Scotch versus single malt: what is the difference?",
+     "options": [
+      "Blended is made in Ireland. Single malt in Scotland",
+      "Blended is aged longer. Single malt is always peated",
+      "Blended mixes grain and malt. Single malt comes from one distillery",
+      "Blended is bottled by hand. Single malt by machine"
+     ],
+     "answer": 2,
+     "why": "Chivas Regal 12 is a blended Scotch: honey, orchard fruit, round. Glenfiddich 12 is a Speyside single malt with fresh pear."
+    },
+    {
+     "id": "vip22",
+     "section": "Comps and reports",
+     "q": "Which three details do you note for every comp?",
+     "options": [
+      "Type, amount and who approved it",
+      "Type, table and the Server's name",
+      "Guest name, phone and seat",
+      "Amount, time and promoter name"
+     ],
+     "answer": 0,
+     "why": "Every comp: the type, the amount and who approved it. The nightly report depends on it."
+    },
+    {
+     "id": "vip03",
+     "section": "Guest paths",
+     "q": "A guest says \"Just the bar.\" What happens?",
+     "options": [
+      "Let them straight in: order at the Cashier, collect at the collection point",
+      "Ask them to wait at the desk until the bar is quieter",
+      "Walk them to a table so a Server can take the order",
+      "Add them to the guest list first, then let them in"
+     ],
+     "answer": 0,
+     "why": "Bar-only guests go straight in. They order at the Cashier and collect at the collection point. Nothing is made until it is punched and paid."
+    },
+    {
+     "id": "vip24",
+     "section": "Handoff",
+     "q": "You hand over the table, but the Server turns away without repeating it. What do you do?",
+     "options": [
+      "Write it on the ticket and leave",
+      "Wait for the say-back. It is not handed off until it is said back",
+      "Leave, the Server heard you",
+      "Repeat it louder and walk away"
+     ],
+     "answer": 1,
+     "why": "Every handoff is said back. Not said back means not handed off. The Server says it back before the Host leaves."
+    },
+    {
+     "id": "vpp04",
+     "section": "Vodka and gin",
+     "q": "A guest asks what \"London Dry\" means. What do you say?",
+     "options": [
+      "It is aged dry in oak barrels",
+      "It is distilled twice with dried fruit",
+      "No sugar is added after distilling",
+      "It is only made in London"
+     ],
+     "answer": 2,
+     "why": "London Dry gin is fresh, piney and dry because no sugar is added after distilling. Beefeater is our London Dry."
+    },
+    {
+     "id": "vip26",
+     "section": "Seating",
+     "q": "Once a table is seated, who punches the WELCOME SNACK, and at what price?",
+     "options": [
+      "The Host, at 0 price",
+      "The Cashier, at a discount",
+      "The Server, at 0 price",
+      "The Runner, at 0 price"
+     ],
+     "answer": 2,
+     "why": "Server punches WELCOME SNACK at 0. The Pantry prepares it, and the Runner delivers. Whenever a table is seated, the welcome drink and snack must go out."
+    },
+    {
+     "id": "vpp10",
+     "section": "Whisky and cognac",
+     "q": "Which whisky is a blended malt, soft with vanilla and great for mixing?",
+     "options": [
+      "Jameson",
+      "Monkey Shoulder",
+      "Bulleit Bourbon",
+      "Chivas Regal 12"
+     ],
+     "answer": 1,
+     "why": "Monkey Shoulder, 150K a single. Jameson is Irish and triple distilled. Bulleit is high rye. Chivas is a blended Scotch."
+    },
+    {
+     "id": "vpp17",
+     "section": "Cocktails",
+     "q": "A guest asks: \"Is there iced tea in a Long Island?\"",
+     "options": [
+      "No. It is gin, tonic and lime",
+      "Yes, tea replaces the cola",
+      "No. It is four spirits with lime and cola. It only tastes like iced tea",
+      "Yes, a splash of black tea"
+     ],
+     "answer": 2,
+     "why": "Long Island tastes like iced tea but hits like a party. It is strong, so warn the guest kindly."
+    },
+    {
+     "id": "vip10",
+     "section": "Promoters",
+     "q": "A promoter confirms 9 guests. What does the table receive?",
+     "options": [
+      "1 prosecco only",
+      "1 spirit and 1 prosecco",
+      "2 spirits",
+      "1 spirit only"
+     ],
+     "answer": 1,
+     "why": "Up to 6 confirmed guests: 1 spirit. 7 to 12: 1 spirit and 1 prosecco. Vouchers are prepared per confirmed list and collected at check-in."
+    },
+    {
+     "id": "vip09",
+     "section": "Promoters",
+     "q": "A promoter asks you to hold three tables for tonight. What is right?",
+     "options": [
+      "Hold all three, promoters decide the count",
+      "Hold none until the promoter pays a deposit",
+      "Hold three if the promoter promises 20 guests",
+      "Up to 2 tables. More needs OM or GM coordination"
+     ],
+     "answer": 3,
+     "why": "Table holds go through table reservations, managed by the Host. A promoter can request up to 2 tables. More needs coordination with the OM or GM."
+    },
+    {
+     "id": "vip05",
+     "section": "Guest paths",
+     "q": "A guest at the bar wants a table later. What is the flow?",
+     "options": [
+      "The nearest Server picks a free table and seats them",
+      "The guest picks a table and tells the Cashier",
+      "Any staff calls the Host, who checks, assigns and walks the guest over",
+      "The Bartender points to any empty table"
+     ],
+     "answer": 2,
+     "why": "Table later: any staff calls the Host. The Host checks and assigns, walks the guest over, and the Server says it back."
+    },
+    {
+     "id": "vpp11",
+     "section": "Whisky and cognac",
+     "q": "Which one is a Speyside single malt with fresh pear and gentle sweetness?",
+     "options": [
+      "Hennessy VSOP",
+      "Jack Daniel's No.7",
+      "Glenfiddich 12",
+      "Jim Beam White"
+     ],
+     "answer": 2,
+     "why": "Glenfiddich 12 is bottle only, 3.5M, a classic first single malt. Hennessy VSOP is a cognac, grape brandy from France."
+    },
+    {
+     "id": "vpp14",
+     "section": "Liqueurs and aperitifs",
+     "q": "A guest asks: \"Aperol or Campari, which is lighter and sweeter?\"",
+     "options": [
+      "Both are the same, just different labels",
+      "Aperol. Campari is darker, bitter and herbal",
+      "Campari. Aperol is darker and bitter",
+      "Aperol is a vermouth, Campari is a gin"
+     ],
+     "answer": 1,
+     "why": "Aperol goes in the Aperol Spritz. Campari goes in the Negroni and the Peach Negroni."
+    },
+    {
+     "id": "vpp02",
+     "section": "Vodka and gin",
+     "q": "Which country does Absolut vodka come from?",
+     "options": [
+      "Scotland",
+      "Sweden",
+      "France",
+      "Poland"
+     ],
+     "answer": 1,
+     "why": "Absolut is from Sweden, made from winter wheat. Smooth with a full, slightly creamy feel."
+    },
+    {
+     "id": "vpp06",
+     "section": "Rum and tequila",
+     "q": "A guest asks: \"What is tequila made from?\"",
+     "options": [
+      "Sugarcane from the Caribbean",
+      "Cactus fruit from any region of Mexico",
+      "Corn from Kentucky",
+      "Blue agave from Jalisco. Look for 100% agave on the bottle"
+     ],
+     "answer": 3,
+     "why": "Tequila is blue agave from Jalisco. 100% agave means no other sugars. Premium tequila is sipped, no salt and lime needed."
+    },
+    {
+     "id": "vip13",
+     "section": "Vouchers",
+     "q": "Which set lists our voucher types?",
+     "options": [
+      "House Spirit, Prosecco, Shisha, Beer, By Pitcher",
+      "House Spirit, Prosecco, Shisha, By Glass, By Pitcher",
+      "House Spirit, Prosecco, Cigar, By Glass, By Bottle",
+      "House Spirit, Champagne, Shisha, By Glass, By Pitcher"
+     ],
+     "answer": 1,
+     "why": "Five types: House Spirit, Prosecco, Shisha, By Glass, By Pitcher. The type on the voucher decides what the Server may punch."
+    },
+    {
+     "id": "vip12",
+     "section": "Promoters",
+     "q": "A promoter table asks for an extra bottle beyond their voucher. What now?",
+     "options": [
+      "Say no, extra bottles are never allowed",
+      "Extra bottles need management approval. Check first, then tell the Server",
+      "Tell the Server to punch it as a comp",
+      "Approve it yourself, the promoter is a regular"
+     ],
+     "answer": 1,
+     "why": "Extra bottles need management approval. The Host does not approve, punch or promise anything alone."
+    },
+    {
+     "id": "vip19",
+     "section": "Vouchers",
+     "q": "A Server wants to punch a promoter bottle, but the table has no voucher. Correct?",
+     "options": [
+      "Let the Runner deliver it while the voucher is found",
+      "No voucher, no comp. The table collects it at check-in first",
+      "Punch it as a comp and sort out the voucher later",
+      "Punch it at full price and refund after"
+     ],
+     "answer": 1,
+     "why": "The guest checks in and collects the voucher from the Host. The Server takes the comp order only with a voucher in hand."
+    },
+    {
+     "id": "vip06",
+     "section": "Table status",
+     "q": "A guest asks any staff to move them to another table. Who decides?",
+     "options": [
+      "Whoever is closest to the new table",
+      "The Server who owns the table",
+      "The Floor Supervisor on the spot",
+      "The Host only. Tell the Host, let the Host say it back, then move"
+     ],
+     "answer": 3,
+     "why": "Table status goes through the Host only, so the system and the floor always match."
+    },
+    {
+     "id": "vip02",
+     "section": "Greeting",
+     "q": "A guest walks in with no reservation. What is your one question?",
+     "options": [
+      "\"May I have your name, please?\"",
+      "\"Joining a table tonight?\"",
+      "\"Which promoter brought you?\"",
+      "\"Do you have a reservation number?\""
+     ],
+     "answer": 1,
+     "why": "One greeting, one question. Walk-ins are not asked for a name. The goal: welcomed, not interrogated."
+    },
+    {
+     "id": "vpp12",
+     "section": "Wine",
+     "q": "What makes red wine different from white?",
+     "options": [
+      "Red is aged longer in oak. White is aged in steel",
+      "Red comes from Italy. White comes from France",
+      "Red is fermented cold. White is fermented warm",
+      "Red is made with the grape skins. White is made without"
+     ],
+     "answer": 3,
+     "why": "Skins give red its color, body, berry and spice. Rosé gets only a light touch of skin."
+    },
+    {
+     "id": "vip20",
+     "section": "Vouchers",
+     "q": "Which POS note does the Cashier use to close a promoter comp?",
+     "options": [
+      "FREE and the table number",
+      "PROMO 100% and the guest name",
+      "VIP and the Host's name",
+      "COMP and the promoter's name"
+     ],
+     "answer": 3,
+     "why": "The Server hands the voucher to the Cashier, who closes the bill with the note COMP (promoter name)."
+    },
+    {
+     "id": "vip11",
+     "section": "Promoters",
+     "q": "What is the minimum stay for a promoter table?",
+     "options": [
+      "3 hours",
+      "2 hours",
+      "1 hour",
+      "Until closing"
+     ],
+     "answer": 0,
+     "why": "Check-in is 11 PM and the minimum stay is 3 hours. Tell the promoter before the night, not at the table."
+    },
+    {
+     "id": "vpp13",
+     "section": "Wine",
+     "q": "How should we serve red wine?",
+     "options": [
+      "At room temperature in a warm glass",
+      "Well chilled with ice",
+      "Slightly cool",
+      "Frozen for ten minutes"
+     ],
+     "answer": 2,
+     "why": "Red: slightly cool. White: well chilled. Rosé: chilled."
+    },
+    {
+     "id": "vpp01",
+     "section": "Vodka and gin",
+     "q": "A guest asks: \"What is Cîroc made from?\"",
+     "options": [
+      "Grapes. It is a French vodka, soft and lightly fruity",
+      "Rye. It is a Polish vodka, rich with a hint of pepper",
+      "Potatoes. It is an Irish vodka, neutral and dry",
+      "Wheat. It is a Swedish vodka, smooth and creamy"
+     ],
+     "answer": 0,
+     "why": "Cîroc is made from grapes, France. Grey Goose is French wheat, Absolut is Swedish winter wheat, Belvedere is Polish rye."
+    },
+    {
+     "id": "vip21",
+     "section": "Vouchers",
+     "q": "At the end of the night, what happens with the voucher details?",
+     "options": [
+      "They are thrown away once the guests leave",
+      "The Server counts them with the bar team",
+      "The Host hands them to the Cashier, who checks and balances. Any gap goes to the OM",
+      "The Host keeps them until the next shift"
+     ],
+     "answer": 2,
+     "why": "The Host hands all details to the Cashier. The Cashier checks and balances, and any discrepancy is reported to the OM the same night."
+    },
+    {
+     "id": "vip01",
+     "section": "Greeting",
+     "q": "How do we address a female guest, from the door to the farewell?",
+     "options": [
+      "\"My lady\"",
+      "\"Madam\"",
+      "\"Miss\"",
+      "\"Ma'am\""
+     ],
+     "answer": 0,
+     "why": "Male guests are \"Bossku\", female guests are \"My lady\". Every position uses it: greeting, order, payment and farewell."
+    },
+    {
+     "id": "vip25",
+     "section": "Handoff",
+     "q": "The Desk Host says: \"S10, six guests, reservation confirmed, promoter A.\" What does the Stairs Host do?",
+     "options": [
+      "Walk them up without saying anything",
+      "Say it back: \"Got it, S10, six guests.\" Then walk them up",
+      "Ask the guests for the name again to double-check",
+      "Send them back to the desk to confirm"
+     ],
+     "answer": 1,
+     "why": "Already asked at the desk means not asked again on the stairs. Say it back, then walk the guest up."
+    },
+    {
+     "id": "vpp07",
+     "section": "Whisky and cognac",
+     "q": "A guest asks: \"What is bourbon?\"",
+     "options": [
+      "Whiskey made from corn, triple distilled. Soft and grassy",
+      "Whiskey made mostly from corn in new charred oak. Sweet, vanilla, caramel",
+      "Whiskey made from rye in copper pots. Light and floral",
+      "Whiskey made from barley in old sherry casks. Smoky and dry"
+     ],
+     "answer": 1,
+     "why": "Jim Beam White is a Kentucky bourbon: vanilla and caramel. Bulleit is a high-rye bourbon, spicy and dry."
+    },
+    {
+     "id": "vip23",
+     "section": "Handoff",
+     "q": "Which is a complete Host to Server handoff?",
+     "options": [
+      "\"S10, six guests.\"",
+      "\"Table S10 over there, please look after them.\"",
+      "\"Table S10, six guests, promoter A, comp one bottle.\"",
+      "\"They are VIP, you know what to do.\""
+     ],
+     "answer": 2,
+     "why": "A full handoff names the table, pax, promoter and comp, so the Server never asks the guest again."
+    },
+    {
+     "id": "vip29",
+     "section": "Role limits",
+     "q": "A seated guest asks you to take a drink order. What do you do?",
+     "options": [
+      "Take it and punch it yourself",
+      "Take it and tell the Server later",
+      "Call the Server. Taking orders, punching and payment are not your job",
+      "Take it and send the Runner directly"
+     ],
+     "answer": 2,
+     "why": "The Host does not take orders, punch, take payment or close bills. Hand it to the Server and let them say it back."
+    },
+    {
+     "id": "vip16",
+     "section": "Vouchers",
+     "q": "Where are vouchers kept, and when are they counted?",
+     "options": [
+      "At the bar, counted when a table asks for one",
+      "In the host desk drawer, counted at open and at close",
+      "In your pocket, counted only at close",
+      "With the Cashier, counted only at the start"
+     ],
+     "answer": 1,
+     "why": "Vouchers live in the drawer at the host desk. Count them at open and at close, and never leave them behind when the desk is empty."
+    },
+    {
+     "id": "vip14",
+     "section": "Vouchers",
+     "q": "How does the nightly voucher need reach the OM or Floor Manager?",
+     "options": [
+      "The Cashier prints it from the POS at opening",
+      "The Server writes it on the bar notice board",
+      "The promoter asks the OM directly by message",
+      "The VIP Host sends it on one combined Voucher Form"
+     ],
+     "answer": 3,
+     "why": "One combined Voucher Form covers both the request and the handover, so there is one record per night."
+    },
+    {
+     "id": "vpp16",
+     "section": "Liqueurs and aperitifs",
+     "q": "A guest asks: \"What is Baileys?\"",
+     "options": [
+      "A herbal liqueur served ice cold",
+      "A French aniseed spirit served with water",
+      "Irish cream: Irish whiskey, cream and cocoa",
+      "A peach liqueur from the Netherlands"
+     ],
+     "answer": 2,
+     "why": "Baileys is served over ice, or as a shot. Jägermeister is the herbal one, Ricard is the aniseed one."
+    },
+    {
+     "id": "vpp03",
+     "section": "Vodka and gin",
+     "q": "What must lead the flavor in any gin?",
+     "options": [
+      "Cucumber",
+      "Juniper",
+      "Citrus peel",
+      "Rose"
+     ],
+     "answer": 1,
+     "why": "Juniper must lead. Other botanicals add citrus, spice and flowers. Hendrick's adds cucumber and rose."
+    },
+    {
+     "id": "vpp08",
+     "section": "Whisky and cognac",
+     "q": "What makes Tennessee whiskey, like Jack Daniel's, different?",
+     "options": [
+      "It is filtered through charcoal for extra smoothness",
+      "It is aged underground for 20 years",
+      "It is made only from rye",
+      "It is distilled three times"
+     ],
+     "answer": 0,
+     "why": "Jack Daniel's No.7 is charcoal mellowed: smooth, toasty, sweet."
+    },
+    {
+     "id": "vip17",
+     "section": "Vouchers",
+     "q": "A promoter table needs 2 extra vouchers mid-night. What do you do?",
+     "options": [
+      "Write two new vouchers yourself and sign them",
+      "Tell the Server to punch a comp without vouchers",
+      "Add rows on the same form and get the OM or FM to initial beside them",
+      "Take two spare blank vouchers from the drawer"
+     ],
+     "answer": 2,
+     "why": "Extra vouchers are extra rows on the same Voucher Form, initialed by the OM or FM. One form keeps the nightly count honest."
     }
    ]
   }

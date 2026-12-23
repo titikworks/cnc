@@ -2,107 +2,133 @@
  "staff": [
   {
    "name": "I Gusti Bagus Kresna Putra",
-   "role": "Head Bar"
+   "role": "Head Bar",
+   "team": "bar"
   },
   {
    "name": "Putu Krisna Arya Wiguna",
-   "role": "Floor Supervisor"
+   "role": "Floor Supervisor",
+   "team": "floor"
   },
   {
    "name": "Subenshen",
-   "role": "Floor Supervisor"
+   "role": "Floor Supervisor",
+   "team": "floor"
   },
   {
    "name": "Gayatri Sukma Diningrum",
-   "role": "VIP Hosts"
+   "role": "VIP Hosts",
+   "team": "vip"
   },
   {
    "name": "Made Ani Oktaviani",
-   "role": "VIP Hosts"
+   "role": "VIP Hosts",
+   "team": "vip"
   },
   {
    "name": "Louis Yudha Pratama Siboro",
-   "role": "Server"
+   "role": "Server",
+   "team": "floor"
   },
   {
    "name": "Made Suardi Kertiyasa",
-   "role": "Server"
+   "role": "Server",
+   "team": "floor"
   },
   {
    "name": "Siti Armelyza Putri",
-   "role": "Server"
+   "role": "Server",
+   "team": "floor"
   },
   {
    "name": "I Putu Putra Yasa",
-   "role": "Server"
+   "role": "Server",
+   "team": "floor"
   },
   {
    "name": "Komang Okta Satwika",
-   "role": "Server"
+   "role": "Server",
+   "team": "floor"
   },
   {
    "name": "Dimas Putra Handoyo",
-   "role": "Runner"
+   "role": "Runner",
+   "team": "floor"
   },
   {
    "name": "Dwi Fatmawati",
-   "role": "Cashier"
+   "role": "Cashier",
+   "team": "floor"
   },
   {
    "name": "I Gusti Ayu Putu Okta Ratna Sari",
-   "role": "Cashier"
+   "role": "Cashier",
+   "team": "floor"
   },
   {
    "name": "Ni Komang Wahyuni Maheswari",
-   "role": "Cashier"
+   "role": "Cashier",
+   "team": "floor"
   },
   {
    "name": "Gede Rangga Rismawa",
-   "role": "Bartender"
+   "role": "Bartender",
+   "team": "bar"
   },
   {
    "name": "Kadek Oyik Eka Putra",
-   "role": "Bartender"
+   "role": "Bartender",
+   "team": "bar"
   },
   {
    "name": "Kadek Priya Kertiyasa",
-   "role": "Bartender"
+   "role": "Bartender",
+   "team": "bar"
   },
   {
    "name": "Kadek Yoga Ariwiguna",
-   "role": "Bartender"
+   "role": "Bartender",
+   "team": "bar"
   },
   {
    "name": "Yoseph Denny Suhendar",
-   "role": "Bartender"
+   "role": "Bartender",
+   "team": "bar"
   },
   {
    "name": "I Gusti Agung Dwi Praba Amiarsa",
-   "role": "Barback (Jr. Bartender)"
+   "role": "Barback (Jr. Bartender)",
+   "team": "bar"
   },
   {
    "name": "I Kadek Wira Negara",
-   "role": "Barback (Jr. Bartender)"
+   "role": "Barback (Jr. Bartender)",
+   "team": "bar"
   },
   {
    "name": "Ni Putu Selin",
-   "role": "Barback (Jr. Bartender)"
+   "role": "Barback (Jr. Bartender)",
+   "team": "bar"
   },
   {
    "name": "Reyhan Agata Izzan Shafa",
-   "role": "Barback (Jr. Bartender)"
+   "role": "Barback (Jr. Bartender)",
+   "team": "bar"
   },
   {
    "name": "Ervi Ardani",
-   "role": "Housekeeper"
+   "role": "Housekeeper",
+   "team": "floor"
   },
   {
    "name": "Ni Wayan Dianayanti",
-   "role": "Housekeeper"
+   "role": "Housekeeper",
+   "team": "floor"
   },
   {
    "name": "Elfira Cahyani",
-   "role": "Housekeeper"
+   "role": "Housekeeper",
+   "team": "floor"
   }
  ]
 }

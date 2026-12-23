@@ -14,38 +14,60 @@ window.QuizHost = function (app, S, esc, topbar) {
     hk.addEventListener("keydown", function (e) { if (e.key === "Enter") go(); });
   }
 
-  function rank(results, quizId) {
+  var F = { quiz: "all", team: "all" }, lastRes = null;
+  var TEAMS = [["all", "Semua tim"], ["bar", "Bar"], ["floor", "Floor"], ["vip", "VIP Host"]];
+  function teamOf(name) { var k = QuizAPI.norm(name), m = (S.staff || []).filter(function (x) { return QuizAPI.norm(x.name) === k; })[0]; return m ? m.team : null; }
+
+  // Satu logika untuk semua filter: nilai terbaik per orang per quiz; "Semua quiz" = rata-rata nilai terbaik per quiz yang diikuti.
+  function rank(results) {
     var best = {};
     results.forEach(function (r) {
-      if (r.quizId !== quizId) return;
-      var k = QuizAPI.norm(r.name), b = best[k];
-      if (!b || r.score > b.score || (r.score === b.score && r.points > b.points)) best[k] = r;
+      if (F.quiz !== "all" && r.quizId !== F.quiz) return;
+      if (F.team !== "all" && teamOf(r.name) !== F.team) return;
+      var k = QuizAPI.norm(r.name), q = best[k] = best[k] || { name: r.name, per: {} }, b = q.per[r.quizId];
+      if (!b || r.score > b.score || (r.score === b.score && r.points > b.points)) q.per[r.quizId] = r;
     });
-    return Object.keys(best).map(function (k) { return best[k]; }).sort(function (a, b) { return b.score - a.score || b.points - a.points || a.seconds - b.seconds; });
+    return Object.keys(best).map(function (k) {
+      var p = best[k].per, ids = Object.keys(p), n = ids.length;
+      var sc = Math.round(ids.reduce(function (a, i) { return a + p[i].score; }, 0) / n);
+      return { name: best[k].name, score: sc, points: ids.reduce(function (a, i) { return a + (p[i].points || 0); }, 0),
+               seconds: ids.reduce(function (a, i) { return a + (p[i].seconds || 0); }, 0), n: n, one: n === 1 ? p[ids[0]] : null };
+    }).sort(function (a, b) { return b.score - a.score || b.points - a.points || a.seconds - b.seconds; });
   }
 
-  function draw(rows, quiz) {
-    var h = topbar(quiz.title + " \u00B7 " + rows.length + " selesai", '<button id="x">Keluar</button>');
-    if (!rows.length) h += '<div class="card center muted">Belum ada yang selesai. Leaderboard muncul otomatis.</div>';
+  function opt(v, t, cur) { return '<option value="' + esc(v) + '"' + (v === cur ? " selected" : "") + ">" + esc(t) + "</option>"; }
+  function shell() {
+    var qs = '<option value="all"' + (F.quiz === "all" ? " selected" : "") + '>Semua quiz (rata-rata)</option>' + S.quizzes.map(function (q) { return opt(q.id, q.title, F.quiz); }).join("");
+    app.innerHTML = topbar("Layar host", '<button id="x">Keluar</button>') +
+      '<div class="filters"><label>Quiz<select id="fq">' + qs + '</select></label><label>Tim<select id="ft">' + TEAMS.map(function (t) { return opt(t[0], t[1], F.team); }).join("") + '</select></label></div><div id="hb"></div>';
+    document.getElementById("x").addEventListener("click", function () { ls(KEYNAME, ""); stop(); location.hash = ""; });
+    document.getElementById("fq").addEventListener("change", function (e) { F.quiz = e.target.value; draw(); });
+    document.getElementById("ft").addEventListener("change", function (e) { F.team = e.target.value; draw(); });
+  }
+
+  function draw() {
+    var rows = rank(lastRes || []), h = "";
+    if (!rows.length) h += '<div class="card center muted">Belum ada yang selesai untuk filter ini. Leaderboard muncul otomatis.</div>';
     else {
       var col = ["var(--gold)", "var(--ivory)", "#8a6a45"], hs = [190, 230, 150], order = [1, 0, 2];
-      h += '<div class="pod">';
+      h += '<div class="muted center" style="margin-bottom:6px">' + rows.length + ' selesai</div><div class="pod">';
       order.forEach(function (ix, pos) { var r = rows[ix]; if (!r) return; h += '<div style="height:' + hs[pos] + 'px;background:' + col[ix] + '"><div class="m">' + (ix + 1) + '</div><div class="n">' + esc(r.name) + '</div><div class="v">' + r.score + '</div></div>'; });
       h += '</div><div class="card"><table class="lb">';
-      rows.forEach(function (r, i) { h += '<tr><td class="r">' + (i + 1) + '</td><td>' + esc(r.name) + '</td><td class="s">' + r.correct + '/' + r.total + (r.score >= C.PASS_MARK ? " \u2713" : "") + '</td><td class="p">' + r.score + '</td></tr>'; });
+      rows.forEach(function (r, i) {
+        var det = r.one ? r.one.correct + "/" + r.one.total : r.n + " quiz";
+        h += '<tr><td class="r">' + (i + 1) + '</td><td>' + esc(r.name) + '</td><td class="s">' + det + (r.score >= C.PASS_MARK ? " \u2713" : "") + '</td><td class="p">' + r.score + '</td></tr>';
+      });
       h += '</table></div>';
     }
-    app.innerHTML = h;
-    document.getElementById("x").addEventListener("click", function () { ls(KEYNAME, ""); stop(); location.hash = ""; });
+    document.getElementById("hb").innerHTML = h;
   }
 
   async function run() {
-    var quiz = S.quizzes[0];
     async function tick() {
       var res = await QuizAPI.get("getAllQuizResults", { key: ls(KEYNAME) || "" });
       if (res.error === "forbidden") { clearInterval(timer); return askKey("Kunci salah."); }
       if (res.error) return;
-      draw(rank(res.results || [], quiz.id), quiz);
+      lastRes = res.results || []; if (!document.getElementById("hb")) shell(); draw();
     }
     app.innerHTML = topbar("Layar host") + '<div class="loading">Memuat...</div>';
     await tick(); clearInterval(timer); timer = setInterval(tick, C.HOST_REFRESH_SECONDS * 1000);
