@@ -28,7 +28,7 @@ window.QuizHost = function (app, S, esc, topbar) {
     var h = topbar(quiz.title + " \u00B7 " + rows.length + " selesai", '<button id="x">Keluar</button>');
     if (!rows.length) h += '<div class="card center muted">Belum ada yang selesai. Leaderboard muncul otomatis.</div>';
     else {
-      var col = ["var(--gold)", "var(--teal)", "var(--coral-dark)"], hs = [190, 230, 150], order = [1, 0, 2];
+      var col = ["var(--gold)", "var(--ivory)", "#8a6a45"], hs = [190, 230, 150], order = [1, 0, 2];
       h += '<div class="pod">';
       order.forEach(function (ix, pos) { var r = rows[ix]; if (!r) return; h += '<div style="height:' + hs[pos] + 'px;background:' + col[ix] + '"><div class="m">' + (ix + 1) + '</div><div class="n">' + esc(r.name) + '</div><div class="v">' + r.score + '</div></div>'; });
       h += '</div><div class="card"><table class="lb">';

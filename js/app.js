@@ -14,15 +14,16 @@
   function dlong(iso) { var d = new Date(iso); return isNaN(d) ? "-" : d.getDate() + " " + MONTHS[d.getMonth()] + " " + d.getFullYear(); }
   function uid() { return "r" + Date.now().toString(36) + Math.random().toString(36).slice(2, 8); }
   function topbar(sub, btn) {
-    return '<div class="topbar"><div style="min-width:0"><h1>Cangga Quiz</h1><div class="sub">' + esc(sub) + '</div></div>' + (btn || "") + '</div>';
+    return '<div class="topbar"><div class="brand"><img class="logo" src="assets/cangga-wordmark-ivory.svg" alt="Cangga"><div class="sub">' + esc(sub) + '</div></div>' + (btn || "") + '</div>';
   }
 
   /* ---------------- pilih nama ---------------- */
   function roster() { return (S.staff || []).map(function (x) { return x.name; }); }
   function renderLogin(typed) {
     var R = roster(), free = typed || !R.length;
-    app.innerHTML = topbar("Siapa kamu?") +
-      '<div class="card"><h2>Pilih namamu</h2><label for="nm">' + (free ? "Ketik nama lengkap kamu" : "Ketik untuk mencari namamu") + '</label>' +
+    app.innerHTML = topbar("Product Knowledge Quiz") +
+      '<div class="hero"><img class="sun" src="assets/cangga-sun-gold.svg" alt=""><h1>Siapa kamu?</h1><p>Pilih namamu untuk mulai</p></div>' +
+      '<div class="card"><h2>Nama</h2><label for="nm">' + (free ? "Ketik nama lengkap kamu" : "Ketik untuk mencari namamu") + '</label>' +
       '<input type="text" id="nm" autocomplete="off" maxlength="40"><div id="sug"></div>' +
       (free ? '<button class="primary" id="go" disabled>Lanjut</button>' : "") +
       (!free ? '<button class="secondary" id="own">Namaku tidak ada di daftar</button>' : (R.length ? '<button class="secondary" id="list">Kembali ke daftar nama</button>' : "")) +
@@ -82,7 +83,7 @@
     if (R.length) {
       h += '<div class="card"><h2>Riwayat</h2>';
       R.slice().reverse().slice(0, 15).forEach(function (r) {
-        h += '<div class="hist"><div><div style="font-weight:600">' + esc(r.quizTitle) + '</div><div class="muted">' + dlong(r.takenAt) + ' \u00B7 ' + r.correct + '/' + r.total + ' benar</div></div><b style="color:' + (r.score >= C.PASS_MARK ? "var(--green)" : "var(--red)") + '">' + r.score + '</b></div>';
+        h += '<div class="hist"><div><div style="font-weight:600">' + esc(r.quizTitle) + '</div><div class="muted">' + dlong(r.takenAt) + ' \u00B7 ' + r.correct + '/' + r.total + ' benar</div></div><b style="color:' + (r.score >= C.PASS_MARK ? "var(--ok)" : "var(--bad)") + '">' + r.score + '</b></div>';
       });
       h += '</div>';
     }
@@ -170,8 +171,8 @@
     document.getElementById("home").addEventListener("click", goHome);
     var ok = await save(payload), el = document.getElementById("saved");
     if (!el) return;
-    if (ok === true) el.innerHTML = '<span style="color:var(--green);font-weight:700">\u2713 Nilai tersimpan</span>';
-    else el.innerHTML = '<span style="color:var(--amber)">Belum tersimpan (koneksi). Akan dicoba lagi otomatis saat kamu buka halaman nilai.</span>';
+    if (ok === true) el.innerHTML = '<span style="color:var(--ok);font-weight:700">\u2713 Nilai tersimpan</span>';
+    else el.innerHTML = '<span style="color:var(--gold)">Belum tersimpan (koneksi). Akan dicoba lagi otomatis saat kamu buka halaman nilai.</span>';
   }
 
   /* ---------------- boot ---------------- */
