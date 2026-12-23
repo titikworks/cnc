@@ -1,0 +1,415 @@
+{
+ "quizzes": [
+  {
+   "id": "product-knowledge-1",
+   "title": "Product Knowledge #1",
+   "subtitle": "Bar dan produk Cangga",
+   "date": "2026-12-23",
+   "questions": [
+    {
+     "id": "pk01",
+     "section": "Menu and service",
+     "q": "One single pour is how many ml?",
+     "options": [
+      "30 ml",
+      "20 ml",
+      "45 ml",
+      "60 ml"
+     ],
+     "answer": 0,
+     "why": "A single is a 30 ml pour."
+    },
+    {
+     "id": "pk02",
+     "section": "Menu and service",
+     "q": "About how many pours are in one bottle?",
+     "options": [
+      "About 22",
+      "About 12",
+      "About 16",
+      "About 30"
+     ],
+     "answer": 0,
+     "why": "A bottle holds about 22 pours, and costs about the same as 20 singles."
+    },
+    {
+     "id": "pk03",
+     "section": "Menu and service",
+     "q": "How does a double compare with two singles?",
+     "options": [
+      "A double costs less than two singles",
+      "Exactly the same price",
+      "A double costs more",
+      "Doubles are not sold"
+     ],
+     "answer": 0,
+     "why": "Double is priced below two singles, so it is the better deal."
+    },
+    {
+     "id": "pk04",
+     "section": "Menu and service",
+     "q": "What does ++ after a price mean?",
+     "options": [
+      "Plus 8% service charge and 10% tax",
+      "Plus 10% service only",
+      "Plus 5% tax",
+      "Happy hour price"
+     ],
+     "answer": 0,
+     "why": "Menu prices are plus 8% service charge and 10% tax. Say it before the guest asks."
+    },
+    {
+     "id": "pk05",
+     "section": "Menu and service",
+     "q": "The bottle must reach the table within...",
+     "options": [
+      "5 minutes",
+      "3 minutes",
+      "10 minutes",
+      "15 minutes"
+     ],
+     "answer": 0,
+     "why": "Condiments, glass and ice arrive first. The bottle follows within 5 minutes."
+    },
+    {
+     "id": "pk06",
+     "section": "Menu and service",
+     "q": "What comes with a 750 ml bottle as mixers?",
+     "options": [
+      "4 canned sodas (no Red Bull) or 1 juice pitcher",
+      "2 Red Bull",
+      "6 canned sodas",
+      "No mixers"
+     ],
+     "answer": 0,
+     "why": "4 canned sodas, can be mixed, no Red Bull. Or one juice pitcher."
+    },
+    {
+     "id": "pk07",
+     "section": "Wine",
+     "q": "How many ml is one glass of wine?",
+     "options": [
+      "125 ml",
+      "100 ml",
+      "150 ml",
+      "175 ml"
+     ],
+     "answer": 0,
+     "why": "125 ml, so six glasses per bottle."
+    },
+    {
+     "id": "pk08",
+     "section": "Spirits",
+     "q": "What is our house pour vodka?",
+     "options": [
+      "Absolut",
+      "Cîroc",
+      "Belvedere",
+      "Grey Goose"
+     ],
+     "answer": 0,
+     "why": "Absolut is the house vodka."
+    },
+    {
+     "id": "pk09",
+     "section": "Spirits",
+     "q": "Which gin is infused with cucumber and rose?",
+     "options": [
+      "Hendrick's",
+      "Beefeater",
+      "Bombay Sapphire",
+      "Gordon's"
+     ],
+     "answer": 0,
+     "why": "Hendrick's from Scotland. Serve it with cucumber."
+    },
+    {
+     "id": "pk10",
+     "section": "Spirits",
+     "q": "What is our house pour tequila?",
+     "options": [
+      "Olmeca Altos Plata",
+      "Don Julio Blanco",
+      "Patrón Reposado",
+      "La Piña"
+     ],
+     "answer": 0,
+     "why": "Olmeca Altos Plata, 100% agave from Jalisco."
+    },
+    {
+     "id": "pk11",
+     "section": "Spirits",
+     "q": "What is our house pour whisky?",
+     "options": [
+      "Jim Beam White",
+      "Jameson",
+      "Bulleit",
+      "Chivas Regal 12"
+     ],
+     "answer": 0,
+     "why": "Jim Beam White, a Kentucky bourbon."
+    },
+    {
+     "id": "pk12",
+     "section": "Spirits",
+     "q": "Which of these is an Irish whiskey?",
+     "options": [
+      "Jameson",
+      "Jack Daniel's",
+      "Monkey Shoulder",
+      "Bulleit"
+     ],
+     "answer": 0,
+     "why": "Jameson is Irish, triple distilled, light and smooth."
+    },
+    {
+     "id": "pk13",
+     "section": "Spirits",
+     "q": "What is a Reposado tequila?",
+     "options": [
+      "Rested in oak for 2 to 12 months",
+      "Never aged",
+      "Aged 1 to 3 years",
+      "Flavored with coconut"
+     ],
+     "answer": 0,
+     "why": "Reposado rests in oak 2 to 12 months. Smoother, with vanilla and caramel."
+    },
+    {
+     "id": "pk14",
+     "section": "Spirits",
+     "q": "Which tequila style is aged 1 to 3 years and made for sipping?",
+     "options": [
+      "Añejo",
+      "Blanco",
+      "Reposado",
+      "Plata"
+     ],
+     "answer": 0,
+     "why": "Añejo: rich, round and warm."
+    },
+    {
+     "id": "pk15",
+     "section": "Spirits",
+     "q": "How is Hennessy VSOP sold?",
+     "options": [
+      "By the bottle only",
+      "By single pour",
+      "By the shot",
+      "By the pitcher"
+     ],
+     "answer": 0,
+     "why": "Hennessy VSOP is on the menu as a bottle only, 5.4M."
+    },
+    {
+     "id": "pk16",
+     "section": "Spirits",
+     "q": "La Piña tequila is...",
+     "options": [
+      "For cocktails and promoter bottles only",
+      "Sold by the single pour",
+      "Our luxury tequila",
+      "A coconut tequila"
+     ],
+     "answer": 0,
+     "why": "La Piña is for cocktails and promoter bottles only, not sold by the pour."
+    },
+    {
+     "id": "pk17",
+     "section": "Wine",
+     "q": "Which one is true?",
+     "options": [
+      "Champagne is made bubbly in the bottle, prosecco in a tank",
+      "Prosecco is made in the bottle",
+      "Champagne is always sweet",
+      "Extra Dry means no sugar"
+     ],
+     "answer": 0,
+     "why": "Champagne: bubbles made in the bottle, toasty and complex. Prosecco: tank, fresh and fruity. Extra Dry is actually a little sweeter than Brut."
+    },
+    {
+     "id": "pk18",
+     "section": "Cocktails",
+     "q": "What goes into a Negroni?",
+     "options": [
+      "Gin, Campari, sweet vermouth",
+      "Vodka, Aperol, soda",
+      "Rum, lime, mint",
+      "Tequila, lime, Cointreau"
+     ],
+     "answer": 0,
+     "why": "Equal parts gin, Campari and sweet vermouth. Bitter, sweet and strong."
+    },
+    {
+     "id": "pk19",
+     "section": "Cocktails",
+     "q": "What is in an Aperol Spritz?",
+     "options": [
+      "Aperol, Albaluna Cuvée, soda",
+      "Campari, tonic, lime",
+      "Aperol, vodka, orange juice",
+      "Aperol, gin, soda"
+     ],
+     "answer": 0,
+     "why": "Aperol, sparkling Albaluna Cuvée and soda. Light and bittersweet."
+    },
+    {
+     "id": "pk20",
+     "section": "Cocktails",
+     "q": "Which cocktail comes with sparkling wine on the side?",
+     "options": [
+      "Pornstar Martini",
+      "Espresso Martini",
+      "Cosmopolitan",
+      "Daiquiri"
+     ],
+     "answer": 0,
+     "why": "Pornstar Martini: passion fruit, vanilla and a shot of sparkling on the side."
+    },
+    {
+     "id": "pk21",
+     "section": "Cocktails",
+     "q": "Which spirit and liqueur make our Espresso Martini?",
+     "options": [
+      "Absolut and Kahlúa",
+      "Beefeater and Campari",
+      "Bacardi and Cointreau",
+      "Jim Beam and Baileys"
+     ],
+     "answer": 0,
+     "why": "Absolut vodka, Kahlúa coffee liqueur and coffee, shaken hard."
+    },
+    {
+     "id": "pk22",
+     "section": "Cocktails",
+     "q": "What gives a Moscow Mule its spice?",
+     "options": [
+      "Ginger beer",
+      "Tonic water",
+      "Ginger ale",
+      "Cola"
+     ],
+     "answer": 0,
+     "why": "Ginger beer. By the way, we do not sell ginger ale."
+    },
+    {
+     "id": "pk23",
+     "section": "Cocktails",
+     "q": "How many drinks are in a 750 ml pitcher?",
+     "options": [
+      "5",
+      "3",
+      "8",
+      "10"
+     ],
+     "answer": 0,
+     "why": "A 750 ml pitcher is 5 drinks, the easy answer for a group of five."
+    },
+    {
+     "id": "pk24",
+     "section": "Prices",
+     "q": "Cîroc, single pour (K ++)?",
+     "options": [
+      "140K",
+      "105K",
+      "120K",
+      "165K"
+     ],
+     "answer": 0,
+     "why": "Cîroc single is 140K."
+    },
+    {
+     "id": "pk25",
+     "section": "Prices",
+     "q": "Don Julio Blanco, single pour (K ++)?",
+     "options": [
+      "165K",
+      "120K",
+      "150K",
+      "190K"
+     ],
+     "answer": 0,
+     "why": "Don Julio Blanco single is 165K. Reposado is 190K."
+    },
+    {
+     "id": "pk26",
+     "section": "Prices",
+     "q": "Shot Tour: how many shots and what price?",
+     "options": [
+      "6 shots, 600K",
+      "4 shots, 400K",
+      "6 shots, 450K",
+      "8 shots, 800K"
+     ],
+     "answer": 0,
+     "why": "Shot Tour is six shots for a flat 600K, and can be mixed too."
+    },
+    {
+     "id": "pk27",
+     "section": "Prices",
+     "q": "Mojito pitcher (K ++)?",
+     "options": [
+      "560K",
+      "660K",
+      "730K",
+      "180K"
+     ],
+     "answer": 0,
+     "why": "Mojito and Daiquiri pitchers are 560K. Long Island 660K, Margarita 730K."
+    },
+    {
+     "id": "pk28",
+     "section": "Prices",
+     "q": "Heineken can (K ++)?",
+     "options": [
+      "80K",
+      "70K",
+      "110K",
+      "40K"
+     ],
+     "answer": 0,
+     "why": "Heineken can 80K. Bintang can 70K. Budweiser and Corona 110K."
+    },
+    {
+     "id": "pk29",
+     "section": "Real guests",
+     "q": "A guest says: \"I want something sweet, not too strong.\" Best offer?",
+     "options": [
+      "Pineapple Daiquiri or Aperol Spritz",
+      "Negroni",
+      "Old Fashioned",
+      "Long Island"
+     ],
+     "answer": 0,
+     "why": "Light, fruity and easy: Pineapple Daiquiri 140K, Aperol Spritz 130K or Pornstar Martini 150K. Negroni, Old Fashioned and Long Island are strong."
+    },
+    {
+     "id": "pk30",
+     "section": "Real guests",
+     "q": "Six friends celebrate a birthday and want to share. Best offer?",
+     "options": [
+      "A bottle with mixers, a pitcher or a Shot Tour",
+      "Six single Clase Azul",
+      "Six glasses of wine",
+      "Six Red Bull"
+     ],
+     "answer": 0,
+     "why": "For groups, bottle, pitcher or Shot Tour is the better deal. Say that."
+    },
+    {
+     "id": "pk31",
+     "section": "Real guests",
+     "q": "How do we describe a drink in three sentences?",
+     "options": [
+      "What it is, how it tastes, what next",
+      "Price, brand, size",
+      "Origin, ABV, cost",
+      "Name, glass, garnish"
+     ],
+     "answer": 0,
+     "why": "What it is, how it tastes, and the best way to drink it or one step up."
+    }
+   ]
+  }
+ ]
+}
