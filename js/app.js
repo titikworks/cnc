@@ -28,6 +28,7 @@
       '<div class="card"><h2>Nama</h2><label for="nm">Ketik untuk mencari namamu</label>' +
       '<input type="text" id="nm" autocomplete="off" maxlength="40"><div id="sug"></div>' +
       '<button class="secondary" id="own">Namaku tidak ada di daftar</button></div>' +
+      '<div class="card learn-card"><h2>Belajar</h2><div class="muted" style="margin-bottom:12px">Alur service dari pintu sampai pulang, latihan skenario dan drill. Tanpa login.</div><button class="primary" id="lrn">Simulasi Service</button></div>' +
       (QuizAPI.local ? '<div class="pending">Mode lokal: nilai hanya tersimpan di HP ini, belum ke server.</div>' : "");
     var nm = document.getElementById("nm"), sug = document.getElementById("sug");
     nm.focus();
@@ -39,6 +40,7 @@
       Array.prototype.forEach.call(sug.querySelectorAll(".quiz-row"), function (el) { el.addEventListener("click", function () { renderPin(el.getAttribute("data-n")); }); });
     });
     document.getElementById("own").addEventListener("click", function () { renderRegister(nm.value); });
+    document.getElementById("lrn").addEventListener("click", function () { location.hash = "#belajar"; });
   }
   /* ---------------- daftar staff baru ---------------- */
   function numeric(el) { el.addEventListener("input", function () { el.value = el.value.replace(/\D/g, "").slice(0, 4); }); }
@@ -186,6 +188,7 @@
     var h = topbar(S.user.name + (S.user.role ? " \u00B7 " + S.user.role : ""), '<button id="lo">Keluar</button>');
     if (warn) h += '<div class="pending">' + esc(warn) + '</div>';
     if (pend) h += '<div class="pending">' + pend + ' hasil belum tersimpan ke server. <a href="#" id="retry">Simpan sekarang</a></div>';
+    h += '<div class="card learn-card"><h2>Belajar</h2><div class="muted" style="margin-bottom:12px">Simulasi Service: alur tamu, skenario dan drill per posisi.</div><button class="primary" id="lrn">Buka Simulasi Service</button></div>';
     if (S.user.admin) h += '<div class="card admin-card"><h2>Menu admin</h2><div class="muted" style="margin-bottom:12px">Leaderboard, persetujuan staff, daftar staff dan Quiz Manager.</div><button class="primary" id="adm">Buka panel admin' + (S.pendingCount ? ' \u00B7 ' + S.pendingCount + ' menunggu' : "") + '</button></div>';
     h += '<div class="stats"><div class="stat"><b>' + (last === null ? "-" : last) + '</b><span>Terakhir</span></div><div class="stat"><b>' + (avg === null ? "-" : avg) + '</b><span>Rata-rata</span></div><div class="stat"><b>' + (best === null ? "-" : best) + '</b><span>Terbaik</span></div><div class="stat"><b>' + (mavg === null ? "-" : mavg) + '</b><span>Bulan ini</span></div></div>';
     h += '<div class="card"><h2>Quiz tersedia</h2>';
@@ -210,6 +213,7 @@
     }
     app.innerHTML = h;
     document.getElementById("lo").addEventListener("click", logout);
+    document.getElementById("lrn").addEventListener("click", function () { location.hash = "#belajar"; });
     var ad = document.getElementById("adm"); if (ad) ad.addEventListener("click", function () { location.hash = "#admin"; });
     var rt = document.getElementById("retry");
     if (rt) rt.addEventListener("click", async function (e) { e.preventDefault(); await flushPending(); goHome(); });
@@ -235,6 +239,8 @@
   }
 
   /* ---------------- play ---------------- */
+  function unscored(q) { return /^what[\s-]?if$/i.test(String(q.section || "").trim()); } // bagian "What If" = latihan, tidak dinilai
+  function scoredCount(quiz) { var n = 0; quiz.questions.forEach(function (x) { if (!unscored(x)) n++; }); return Math.max(1, n); }
   function startQuiz(id, quizObj, opts) {
     var q = quizObj || S.quizzes.filter(function (x) { return x.id === id; })[0]; if (!q || !q.questions.length) return;
     S.play = { quiz: q, i: 0, pts: 0, right: 0, streak: 0, wrong: [], t0: Date.now(), order: q.questions.map(function (_, i) { return i; }), test: !!(opts && opts.test), onExit: opts && opts.onExit, hist: [] };
@@ -251,7 +257,7 @@
     P.cur = { q: q, opts: opts, done: false, t: Date.now() };
     var h = '<div class="top"><span>' + (P.i > 0 ? '<button class="mini bk" id="bk">\u2190 Sebelumnya</button> ' : "") + (P.i + 1) + ' / ' + P.order.length + '</span><span>' + (P.streak > 1 ? "\uD83D\uDD25 " + P.streak + " streak \u00B7 " : "") + '<b>' + P.pts + '</b> poin</span></div>' +
       '<div class="pbar"><i style="width:' + (P.i / P.order.length * 100) + '%"></i></div>' + (TIMED ? '<div class="tbar"><i id="tb"></i></div>' : "") +
-      '<div class="top"><span class="sec">' + esc(q.section) + '</span>' + (TIMED ? '<span id="tl">' + T + '</span>' : "") + '</div><div class="q">' + esc(q.q) + '</div><div class="opts">';
+      '<div class="top"><span class="sec">' + esc(q.section) + (unscored(q) ? ' \u00B7 tidak dinilai' : '') + '</span>' + (TIMED ? '<span id="tl">' + T + '</span>' : "") + '</div><div class="q">' + esc(q.q) + '</div><div class="opts">';
     opts.forEach(function (o, k) { h += '<button class="opt c' + k + '" data-k="' + k + '"><span class="k">' + SH[k] + '</span><span>' + esc(o.t) + '</span></button>'; });
     app.innerHTML = h + '</div><div id="fb"></div>'; window.scrollTo(0, 0);
     Array.prototype.forEach.call(app.querySelectorAll(".opt"), function (b) { b.addEventListener("click", function () { pick(+b.getAttribute("data-k")); }); });
@@ -268,15 +274,17 @@
   function pick(k) {
     var P = S.play, c = P && P.cur; if (!c || c.done) return; c.done = true; clearInterval(tmr);
     var T = C.SECONDS_PER_QUESTION, TIMED = C.TIMED === true, el = Math.min(T, (Date.now() - c.t) / 1000), ok = k >= 0 && c.opts[k].c, gain = 0;
-    if (ok) { gain = TIMED ? Math.round(1000 * (1 - (el / T) / 2)) : 1000; P.streak++; if (P.streak >= 3) gain += 100; P.pts += gain; P.right++; }
+    var nsc = unscored(c.q);
+    if (nsc) { /* What If: tanpa poin, tanpa streak, tidak masuk daftar ulang */ }
+    else if (ok) { gain = TIMED ? Math.round(1000 * (1 - (el / T) / 2)) : 1000; P.streak++; if (P.streak >= 3) gain += 100; P.pts += gain; P.right++; }
     else { P.streak = 0; P.wrong.push({ q: c.q, mine: k < 0 ? "(tidak menjawab, waktu habis)" : c.opts[k].t }); }
     Array.prototype.forEach.call(app.querySelectorAll(".opt"), function (b, j) {
       b.disabled = true;
       if (c.opts[j].c) b.classList.add("right"); else { b.classList.add("dim"); if (j === k) b.classList.add("pickbad"); }
     });
-    P.hist[P.i] = { q: c.q, opts: c.opts, k: k, ok: ok };
+    P.hist[P.i] = { q: c.q, opts: c.opts, k: k, ok: ok, nsc: nsc };
     var last = P.i === P.order.length - 1;
-    document.getElementById("fb").innerHTML = '<div class="res"><div class="big ' + (ok ? "ok" : "bad") + '">' + (k < 0 ? "Waktu habis!" : ok ? "Benar!" : "Belum tepat") + '</div><div class="pts">' + (ok ? "+" + gain + " poin" + (P.streak >= 3 ? " (bonus streak)" : "") : "+0 poin") + '</div><div class="why">' + esc(c.q.why) + '</div></div><button class="primary" id="nx" style="margin-top:12px">' + (last ? "Lihat hasil" : "Soal berikutnya") + '</button>' + (P.i > 0 ? '<button class="secondary" id="pv">\u2190 Soal sebelumnya</button>' : "");
+    document.getElementById("fb").innerHTML = '<div class="res"><div class="big ' + (ok ? "ok" : "bad") + '">' + (k < 0 ? "Waktu habis!" : nsc ? (ok ? "Tepat!" : "Lihat jawaban terbaik") : ok ? "Benar!" : "Belum tepat") + '</div><div class="pts">' + (nsc ? "Soal What If: tidak dinilai" : ok ? "+" + gain + " poin" + (P.streak >= 3 ? " (bonus streak)" : "") : "+0 poin") + '</div><div class="why">' + esc(c.q.why) + '</div></div><button class="primary" id="nx" style="margin-top:12px">' + (last ? "Lihat hasil" : "Soal berikutnya") + '</button>' + (P.i > 0 ? '<button class="secondary" id="pv">\u2190 Soal sebelumnya</button>' : "");
     var pv = document.getElementById("pv"); if (pv) pv.addEventListener("click", function () { reviewPrev(P.i - 1); });
     var nx = document.getElementById("nx"); nx.addEventListener("click", function () { P.i++; if (P.i >= P.order.length) finish(); else showQ(); }); nx.focus();
   }
@@ -294,7 +302,7 @@
       h += '<div class="rvopt' + cls + '"><span class="k">' + SH[j] + '</span><span>' + esc(o.t) + '</span>' + (j === H.k ? '<em>jawabanmu</em>' : "") + '</div>';
     });
     if (H.k < 0) h += '<div class="muted">Kamu tidak menjawab soal ini.</div>';
-    h += '<div class="res"><div class="big ' + (H.ok ? "ok" : "bad") + '">' + (H.ok ? "Benar" : "Belum tepat") + '</div><div class="why">' + esc(H.q.why) + '</div></div>' +
+    h += '<div class="res"><div class="big ' + (H.ok ? "ok" : "bad") + '">' + (H.nsc ? (H.ok ? "Tepat (tidak dinilai)" : "Tidak dinilai") : H.ok ? "Benar" : "Belum tepat") + '</div><div class="why">' + esc(H.q.why) + '</div></div>' +
       '<div class="btns"><button class="mini" id="rvp"' + (idx <= 0 ? " disabled" : "") + '>\u2190 Sebelumnya</button><button class="mini" id="rvn"' + (idx >= maxI ? " disabled" : "") + '>Berikutnya \u2192</button></div>' +
       '<button class="primary" id="rvb" style="margin-top:14px">Kembali ke soal ' + (P.i + 1) + '</button></div>';
     ov.innerHTML = h; ov.scrollTop = 0;
@@ -308,7 +316,7 @@
   /* ---------------- hasil ---------------- */
   async function finish() {
     var ov0 = document.getElementById("rv"); if (ov0) ov0.remove();
-    var P = S.play, n = P.order.length, score = Math.round(P.right / n * 100), pass = score >= C.PASS_MARK;
+    var P = S.play, n = scoredCount(P.quiz), score = Math.round(P.right / n * 100), pass = score >= C.PASS_MARK;
     var payload = { name: uname(), clientId: uid(), quizId: P.quiz.id, quizTitle: P.quiz.title, score: score, correct: P.right, total: n, points: P.pts, seconds: Math.round((Date.now() - P.t0) / 1000) };
     var h = topbar(P.test ? "Mode tes (tidak disimpan)" : uname()) + '<div class="card center"><div class="muted">Nilai kamu</div><div class="score">' + score + '</div><span class="pill ' + (pass ? "pass" : "fail") + '">' + (pass ? "LULUS" : "BELUM LULUS (min " + C.PASS_MARK + ")") + '</span>' +
       '<div class="muted" style="margin-top:10px">' + P.right + ' dari ' + n + ' benar \u00B7 ' + P.pts + ' poin</div><div id="saved" class="muted" style="margin-top:10px">' + (P.test ? "Mode tes: nilai ini tidak disimpan." : '<span class="spinner dark"></span>Menyimpan nilai...') + '</div></div>';
@@ -333,6 +341,7 @@
     clearInterval(tmr);
     if (window.QuizAdmin) window.QuizAdmin.stop();
     var n = ls("cq_name"), t = ls("cq_token");
+    if (/^#belajar/.test(location.hash)) return window.QuizLearn.open(location.hash.replace(/^#belajar\/?/, ""));
     if (location.hash === "#host") return window.QuizAdmin.open("key");
     if (n && t) {
       var st = staffOf(n); S.user = S.user || { name: n, role: st ? st.role : "", team: st ? st.team : null };

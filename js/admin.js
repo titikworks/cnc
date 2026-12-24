@@ -420,7 +420,7 @@ window.QuizAdmin = (function () {
     var el = $("ab"), E = A.qe, isNew = A.qi < 0, x = isNew ? { section: "", q: "", options: ["", "", "", ""], answer: 0, why: "" } : E.questions[A.qi];
     var secs = {}; E.questions.forEach(function (y) { if (y.section) secs[y.section] = 1; });
     var h = '<div class="card"><h2>' + (isNew ? "Soal baru" : "Edit soal " + (A.qi + 1)) + '</h2>' +
-      '<label for="qs">Bagian (kategori)</label><input type="text" id="qs" maxlength="40" list="secs" value="' + esc(x.section) + '"><datalist id="secs">' + Object.keys(secs).map(function (s) { return '<option value="' + esc(s) + '">'; }).join("") + '</datalist>' +
+      '<label for="qs">Bagian (kategori). Isi "What If" supaya soal ini tidak dinilai</label><input type="text" id="qs" maxlength="40" list="secs" value="' + esc(x.section) + '"><datalist id="secs">' + Object.keys(secs).map(function (s) { return '<option value="' + esc(s) + '">'; }).join("") + '</datalist>' +
       '<label for="qq">Pertanyaan</label><textarea class="fs" id="qq" rows="3" maxlength="300">' + esc(x.q) + '</textarea>' +
       '<label>Pilihan jawaban (pilih bulatan di samping jawaban yang benar. Kosongkan C dan D kalau cuma 2 pilihan)</label>';
     for (var k = 0; k < 4; k++) h += '<div class="orow"><input type="radio" name="ca" value="' + k + '"' + (x.answer === k ? " checked" : "") + '><span class="ol">' + "ABCD"[k] + '</span><input type="text" class="on" maxlength="140" value="' + esc(x.options[k] || "") + '"></div>';
